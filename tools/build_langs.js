@@ -9,7 +9,7 @@ const ORDER = ['es', 'pt-BR', 'id', 'zh-Hant', 'vi', 'th', 'ms', 'fil'];
 ALL.sort((a, b) => ORDER.indexOf(a.code) - ORDER.indexOf(b.code));
 const PAGES = [{ code: 'ko', path: '', hreflang: 'ko', label: '한국어' }, { code: 'en', path: 'en', hreflang: 'en', label: 'English' }, ...ALL];
 const urlOf = p => `${BASE}/${p.path ? p.path + '/' : ''}`;
-const KEEP = new Set([...PAGES.map(p => p.label), 'Yeonlink', '.', '한국어', 'English', 'App Store', 'Google Play', 'M', 'S', '1', '3', '20', 'km', '≈1 km', '30°', '0', '18', '+', '2', '24', 'h', 'KRW', 'Plus', 'Yeonlink Plus', '₩3,000', '₩9,900', '₩24,900', '₩39,900', 'help@yeonlink.com', 'Instagram', 'ELMO COMPANY', '·', '+82-2-3482-2701', '2F, 410 Sangdo-ro, Dongjak-gu, Seoul 07075, Republic of Korea']);
+const KEEP = new Set([...PAGES.map(p => p.label), 'Yeonlink', '.', '한국어', 'English', 'App Store', 'Google Play', 'M', 'S', '1', '3', '20', 'km', '≈1 km', '30°', '0', '18', '+', '2', '24', 'h', 'KRW', 'Plus', 'Yeonlink Plus', '₩3,000', '₩9,900', '₩24,900', '₩39,900', 'help@yeonlink.com', 'Instagram', 'ELMO COMPANY', '·', '+82-2-3482-2701', '2F, 410 Sangdo-ro, Dongjak-gu, Seoul 07040, Republic of Korea']);
 
 const hreflangBlock = () => PAGES.map(p => `<link rel="alternate" hreflang="${p.hreflang}" href="${urlOf(p)}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${BASE}/en/">`;
 const selectHtml = cur => `<select id="lang" class="langsel" aria-label="${cur.selLabel || 'Language'}">${PAGES.map(p => `<option value="${p.code}"${p.code === cur.code ? ' selected' : ''}>${p.label}</option>`).join('')}</select>`;

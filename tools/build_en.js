@@ -37,7 +37,7 @@ const { chromium } = require('playwright'); const fs=require('fs'), path=require
   const TXT={'>나<':'>Me<','>민<':'>M<','>서<':'>S<','>정책<':'>Policies<','>블로그<':'>Blog<',
     '>엘모컴퍼니(ELMO COMPANY)<':'>ELMO COMPANY<','>대표 조승완<':'>Representative: Seungwan Cho<','>사업자등록번호 108-18-93619<':'>Business registration no. 108-18-93619<',
     '>위치기반서비스사업 신고 제1985호<':'>Location-based service registration no. 1985<','>통신판매업 신고 제2026-서울동작-1363호<':'>Mail-order business registration no. 2026-Seoul Dongjak-1363<',
-    '>서울특별시 동작구 상도로 410, 2층<':'>2F, 410 Sangdo-ro, Dongjak-gu, Seoul 07075, Republic of Korea<','>02-3482-2701<':'>+82-2-3482-2701<',
+    '>서울특별시 동작구 상도로 410, 2층<':'>2F, 410 Sangdo-ro, Dongjak-gu, Seoul 07040, Republic of Korea<','>02-3482-2701<':'>+82-2-3482-2701<',
     '"연링크 Yeonlink 처음으로"':'"Yeonlink home"','"정책"':'"Policies"','"오늘 남겨진 답변 예시"':'"Examples of answers left today"',
     '"내 위치를 1km 칸으로 흐리게 표시하고 주변 사람을 거리 구간으로 보여주는 그림"':'"Illustration: your location blurred to a 1 km cell, with people nearby shown by distance band"'};
   for(const k in TXT) html=html.split(k).join(TXT[k]);
