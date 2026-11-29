@@ -8,6 +8,14 @@
 <link rel="canonical" href="https://yeonlink.com/">
 <link rel="alternate" hreflang="ko" href="https://yeonlink.com/">
 <link rel="alternate" hreflang="en" href="https://yeonlink.com/en/">
+<link rel="alternate" hreflang="es" href="https://yeonlink.com/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://yeonlink.com/pt-br/">
+<link rel="alternate" hreflang="id" href="https://yeonlink.com/id/">
+<link rel="alternate" hreflang="zh-Hant" href="https://yeonlink.com/zh-hant/">
+<link rel="alternate" hreflang="vi" href="https://yeonlink.com/vi/">
+<link rel="alternate" hreflang="th" href="https://yeonlink.com/th/">
+<link rel="alternate" hreflang="ms" href="https://yeonlink.com/ms/">
+<link rel="alternate" hreflang="tl" href="https://yeonlink.com/fil/">
 <link rel="alternate" hreflang="x-default" href="https://yeonlink.com/en/">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="사진보다 답이 먼저. 매일 하나의 질문에 답하면 근처 사람들의 답이 열리는 위치 기반 만남 앱, 연링크.">
@@ -351,7 +359,7 @@ footer .biz span{white-space:nowrap}
       <a href="#near">위치</a>
       <a href="#safe">안전</a>
       <a href="#support">고객지원</a>
-      <label class="sr" for="lang">Language</label><select id="lang" class="langsel" aria-label="Language"><option value="ko">한국어</option><option value="en">English</option></select>
+      <label class="sr" for="lang">Language</label><select id="lang" class="langsel" aria-label="Language"><option value="ko" selected>한국어</option><option value="en">English</option><option value="es">Español</option><option value="pt-BR">Português</option><option value="id">Bahasa Indonesia</option><option value="zh-Hant">繁體中文</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="ms">Bahasa Melayu</option><option value="fil">Filipino</option></select>
       <a class="pill" href="#download">앱 받기</a>
     </nav>
   </div>
@@ -608,7 +616,7 @@ footer .biz span{white-space:nowrap}
     var nav=(navigator.language||'ko').slice(0,2).toLowerCase();
     var PAGE=document.documentElement.getAttribute('data-page-lang')||'ko';
     applyLang(PAGE, false);
-    document.getElementById('lang').addEventListener('change', function(e){ var v=e.target.value; if(v===PAGE)return; try{ localStorage.setItem('yl_lang', v); }catch(_){} location.href = v==='en' ? '/en/' : '/'; });
+    document.getElementById('lang').addEventListener('change', function(e){ var v=e.target.value; if(v===PAGE)return; try{ localStorage.setItem('yl_lang', v); }catch(_){} location.href = ({'ko':'/','en':'/en/','es':'/es/','pt-BR':'/pt-br/','id':'/id/','zh-Hant':'/zh-hant/','vi':'/vi/','th':'/th/','ms':'/ms/','fil':'/fil/'})[v]||'/'; });
   })();
 
   /* 복사 */
