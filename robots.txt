@@ -1,8 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
+Disallow: /aso/
 
 Sitemap: https://yeonlink.com/sitemap.xml
-
-User-agent: *
-Disallow: /aso/
