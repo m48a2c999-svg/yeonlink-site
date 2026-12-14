@@ -1,5 +1,9 @@
 {
- "code": "vi", "path": "vi", "hreflang": "vi", "ogLocale": "vi_VN", "label": "Tiếng Việt",
+ "code": "vi",
+ "path": "vi",
+ "hreflang": "vi",
+ "ogLocale": "vi_VN",
+ "label": "Tiếng Việt",
  "meta": {
   "title": "Yeonlink · Câu trả lời trước. Ứng dụng hẹn hò với một câu hỏi mỗi ngày",
   "description": "Câu trả lời trước, ảnh sau. Trả lời một câu hỏi mỗi ngày và đọc câu trả lời của những người ở gần bạn. Yeonlink là ứng dụng hẹn hò theo vị trí dành cho người từ 18 tuổi (19 tuổi tại Hàn Quốc).",
@@ -106,7 +110,7 @@
   "Now on the App Store and Google Play": "Đã có trên App Store và Google Play",
   "Today, start with an": "Hôm nay, hãy bắt đầu bằng",
   "answer.": "một câu trả lời.",
-  "Yeonlink is on the App Store in 140 countries and regions, and on Google Play in Korea.": "Yeonlink có trên App Store tại 140 quốc gia và khu vực, và trên Google Play tại Hàn Quốc.",
+  "Yeonlink is on the App Store and Google Play in 140 countries and regions.": "Yeonlink có trên App Store và Google Play tại 140 quốc gia và khu vực.",
   "Share with a friend": "Chia sẻ với bạn bè",
   "Copy app link": "Sao chép liên kết ứng dụng",
   "App Store link": "Liên kết App Store",
@@ -153,12 +157,46 @@
   "Language": "Ngôn ngữ"
  },
  "L": {
-  "chips": ["Mang máy ảnh phim đi bộ tới tiệm bánh", "Ra sân tennis giành sân đầu tiên", "Chọn một triển lãm rồi thong thả đi bộ", "Dạo chợ rồi chọn món trưa", "Một vòng công viên với chú chó", "Mở cửa sổ, pha cà phê, đọc vài trang sách", "Ngủ nướng. Thật lòng đấy", "Đạp xe bên sông Hàn", "Trải thảm yoga trước tiên", "Bật radio và gấp quần áo", "Nhắm chỗ cạnh cửa sổ ở quán cà phê gần nhà", "Thay dây đàn guitar rồi chơi một bài"],
-  "dist": ["Trong 1 km", "Khoảng 2 km", "Khoảng 3 km", "Khoảng 5 km", "Khoảng 7 km", "Khoảng 9 km"],
-  "q": ["Giờ đầu tiên của sáng cuối tuần, bạn thường làm gì?", "Ở một khu phố lần đầu đến, bạn tìm nơi nào trước?", "Gần đây điều gì làm bạn cười nhiều nhất?", "Một việc bạn nhất định muốn làm vào ngày mưa?"],
-  "radar": ["Trong 1 km", "~3 km", "~7 km", "~15 km"],
+  "chips": [
+   "Mang máy ảnh phim đi bộ tới tiệm bánh",
+   "Ra sân tennis giành sân đầu tiên",
+   "Chọn một triển lãm rồi thong thả đi bộ",
+   "Dạo chợ rồi chọn món trưa",
+   "Một vòng công viên với chú chó",
+   "Mở cửa sổ, pha cà phê, đọc vài trang sách",
+   "Ngủ nướng. Thật lòng đấy",
+   "Đạp xe bên sông Hàn",
+   "Trải thảm yoga trước tiên",
+   "Bật radio và gấp quần áo",
+   "Nhắm chỗ cạnh cửa sổ ở quán cà phê gần nhà",
+   "Thay dây đàn guitar rồi chơi một bài"
+  ],
+  "dist": [
+   "Trong 1 km",
+   "Khoảng 2 km",
+   "Khoảng 3 km",
+   "Khoảng 5 km",
+   "Khoảng 7 km",
+   "Khoảng 9 km"
+  ],
+  "q": [
+   "Giờ đầu tiên của sáng cuối tuần, bạn thường làm gì?",
+   "Ở một khu phố lần đầu đến, bạn tìm nơi nào trước?",
+   "Gần đây điều gì làm bạn cười nhiều nhất?",
+   "Một việc bạn nhất định muốn làm vào ngày mưa?"
+  ],
+  "radar": [
+   "Trong 1 km",
+   "~3 km",
+   "~7 km",
+   "~15 km"
+  ],
   "copied": "Đã sao chép",
   "select": "Đã chọn. Hãy sao chép"
  },
- "msg": {"copy": "Đã sao chép liên kết ứng dụng.", "manual": "Chọn liên kết ứng dụng bên dưới để sao chép.", "intro": "Bắt đầu bằng trò chuyện. Yeonlink."}
+ "msg": {
+  "copy": "Đã sao chép liên kết ứng dụng.",
+  "manual": "Chọn liên kết ứng dụng bên dưới để sao chép.",
+  "intro": "Bắt đầu bằng trò chuyện. Yeonlink."
+ }
 }

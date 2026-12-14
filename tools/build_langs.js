@@ -5,7 +5,7 @@ const { chromium } = require('playwright'); const fs = require('fs'), path = req
 const root = path.resolve(__dirname, '..');
 const BASE = 'https://yeonlink.com';
 const ALL = fs.readdirSync(path.join(__dirname, 'i18n')).filter(f => f.endsWith('.json')).map(f => JSON.parse(fs.readFileSync(path.join(__dirname, 'i18n', f), 'utf8')));
-const ORDER = ['es', 'pt-BR', 'id', 'zh-Hant', 'vi', 'th', 'ms', 'fil'];
+const ORDER = ['es', 'pt-BR', 'fr', 'de', 'it', 'nl', 'pl', 'tr', 'id', 'zh-Hant', 'vi', 'th', 'ms', 'fil'];
 ALL.sort((a, b) => ORDER.indexOf(a.code) - ORDER.indexOf(b.code));
 const PAGES = [{ code: 'ko', path: '', hreflang: 'ko', label: '한국어' }, { code: 'en', path: 'en', hreflang: 'en', label: 'English' }, ...ALL];
 const urlOf = p => `${BASE}/${p.path ? p.path + '/' : ''}`;
@@ -86,7 +86,7 @@ function commonPatch(html, cur) {
     rep("lang==='vi'? dd+'/'+m : en[m-1]+' '+dd;", "lang==='vi'? dd+'/'+m : lang==='en'? en[m-1]+' '+dd : new Intl.DateTimeFormat(lang,{month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(Date.UTC(2026,m-1,dd)));");
     html = html.replace(/(var messages=\{\n)/, `$1    ${JSON.stringify(tr.code)}:${JSON.stringify(tr.msg)},\n`);
     // 글꼴
-    const LATIN = ['es', 'pt-BR', 'id', 'ms', 'fil'];
+    const LATIN = ['es', 'pt-BR', 'id', 'ms', 'fil', 'fr', 'de', 'it', 'nl', 'pl', 'tr'];
     let css = '';
     if (LATIN.includes(tr.code)) css = `html[lang="${tr.code}"]{--f-kr:Inter,"Helvetica Neue",Arial,sans-serif}html[lang="${tr.code}"] .big{line-height:1.04;font-size:clamp(34px,5.6vw,80px)}`;
     if (tr.code === 'th') css = `html[lang="th"]{--f-kr:"Noto Sans Thai",sans-serif;--f-body:Inter,"Noto Sans Thai",sans-serif;--f-display:"Noto Sans Thai",sans-serif}html[lang="th"] .big{line-height:1.25;font-size:clamp(32px,5.2vw,76px)}html[lang="th"] .mega,html[lang="th"] .mega2,html[lang="th"] .word{line-height:1.2}`;

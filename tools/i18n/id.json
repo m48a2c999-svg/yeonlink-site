@@ -1,5 +1,9 @@
 {
- "code": "id", "path": "id", "hreflang": "id", "ogLocale": "id_ID", "label": "Bahasa Indonesia",
+ "code": "id",
+ "path": "id",
+ "hreflang": "id",
+ "ogLocale": "id_ID",
+ "label": "Bahasa Indonesia",
  "meta": {
   "title": "Yeonlink · Jawaban dulu. Aplikasi kencan dengan satu pertanyaan sehari",
   "description": "Jawaban dulu, foto belakangan. Jawab satu pertanyaan sehari dan baca jawaban orang-orang di sekitarmu. Yeonlink adalah aplikasi kencan berbasis lokasi untuk usia 18+ (19+ di Korea).",
@@ -106,7 +110,7 @@
   "Now on the App Store and Google Play": "Kini di App Store dan Google Play",
   "Today, start with an": "Hari ini, mulai dengan",
   "answer.": "jawaban.",
-  "Yeonlink is on the App Store in 140 countries and regions, and on Google Play in Korea.": "Yeonlink ada di App Store di 140 negara dan wilayah, dan di Google Play di Korea.",
+  "Yeonlink is on the App Store and Google Play in 140 countries and regions.": "Yeonlink tersedia di App Store dan Google Play di 140 negara dan wilayah.",
   "Share with a friend": "Bagikan ke teman",
   "Copy app link": "Salin tautan aplikasi",
   "App Store link": "Tautan App Store",
@@ -153,12 +157,46 @@
   "Language": "Bahasa"
  },
  "L": {
-  "chips": ["Jalan ke toko roti bawa kamera film", "Berangkat pagi demi lapangan tenis pertama", "Pilih satu pameran lalu jalan santai ke sana", "Keliling pasar sambil menentukan makan siang", "Satu putaran taman bersama anjingku", "Kopi, jendela terbuka, dan beberapa halaman buku", "Bangun siang. Serius", "Bersepeda di tepi Sungai Han", "Pertama, gelar matras yoga", "Melipat cucian sambil dengar radio", "Mengincar kursi dekat jendela di kafe dekat rumah", "Ganti senar gitar lalu main satu lagu"],
-  "dist": ["Dalam 1 km", "Sekitar 2 km", "Sekitar 3 km", "Sekitar 5 km", "Sekitar 7 km", "Sekitar 9 km"],
-  "q": ["Apa yang biasanya kamu lakukan di jam pertama pagi akhir pekan?", "Apa yang pertama kamu cari di lingkungan yang belum pernah kamu datangi?", "Apa yang paling membuatmu tertawa akhir-akhir ini?", "Satu hal yang paling kamu suka lakukan saat hujan?"],
-  "radar": ["< 1 km", "~3 km", "~7 km", "~15 km"],
+  "chips": [
+   "Jalan ke toko roti bawa kamera film",
+   "Berangkat pagi demi lapangan tenis pertama",
+   "Pilih satu pameran lalu jalan santai ke sana",
+   "Keliling pasar sambil menentukan makan siang",
+   "Satu putaran taman bersama anjingku",
+   "Kopi, jendela terbuka, dan beberapa halaman buku",
+   "Bangun siang. Serius",
+   "Bersepeda di tepi Sungai Han",
+   "Pertama, gelar matras yoga",
+   "Melipat cucian sambil dengar radio",
+   "Mengincar kursi dekat jendela di kafe dekat rumah",
+   "Ganti senar gitar lalu main satu lagu"
+  ],
+  "dist": [
+   "Dalam 1 km",
+   "Sekitar 2 km",
+   "Sekitar 3 km",
+   "Sekitar 5 km",
+   "Sekitar 7 km",
+   "Sekitar 9 km"
+  ],
+  "q": [
+   "Apa yang biasanya kamu lakukan di jam pertama pagi akhir pekan?",
+   "Apa yang pertama kamu cari di lingkungan yang belum pernah kamu datangi?",
+   "Apa yang paling membuatmu tertawa akhir-akhir ini?",
+   "Satu hal yang paling kamu suka lakukan saat hujan?"
+  ],
+  "radar": [
+   "< 1 km",
+   "~3 km",
+   "~7 km",
+   "~15 km"
+  ],
   "copied": "Tersalin",
   "select": "Terpilih. Silakan salin"
  },
- "msg": {"copy": "Tautan aplikasi tersalin.", "manual": "Pilih tautan aplikasi di bawah untuk menyalinnya.", "intro": "Mulai dari obrolan. Yeonlink."}
+ "msg": {
+  "copy": "Tautan aplikasi tersalin.",
+  "manual": "Pilih tautan aplikasi di bawah untuk menyalinnya.",
+  "intro": "Mulai dari obrolan. Yeonlink."
+ }
 }

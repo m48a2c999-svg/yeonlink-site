@@ -1,5 +1,9 @@
 {
- "code": "pt-BR", "path": "pt-br", "hreflang": "pt-BR", "ogLocale": "pt_BR", "label": "Português",
+ "code": "pt-BR",
+ "path": "pt-br",
+ "hreflang": "pt-BR",
+ "ogLocale": "pt_BR",
+ "label": "Português",
  "meta": {
   "title": "Yeonlink · Primeiro as respostas. O app de namoro com uma pergunta por dia",
   "description": "Primeiro as respostas, depois as fotos. Responda uma pergunta por dia e leia o que as pessoas perto de você responderam. O Yeonlink é um app de namoro por localização para maiores de 18 anos (19 na Coreia).",
@@ -106,7 +110,7 @@
   "Now on the App Store and Google Play": "Já na App Store e no Google Play",
   "Today, start with an": "Hoje, comece com uma",
   "answer.": "resposta.",
-  "Yeonlink is on the App Store in 140 countries and regions, and on Google Play in Korea.": "O Yeonlink está na App Store em 140 países e regiões, e no Google Play na Coreia.",
+  "Yeonlink is on the App Store and Google Play in 140 countries and regions.": "O Yeonlink está na App Store e no Google Play em 140 países e regiões.",
   "Share with a friend": "Compartilhar com um amigo",
   "Copy app link": "Copiar link do app",
   "App Store link": "Link da App Store",
@@ -153,12 +157,46 @@
   "Language": "Idioma"
  },
  "L": {
-  "chips": ["Indo a pé até a padaria com uma câmera de filme", "Saindo cedo para pegar a primeira quadra de tênis", "Escolhendo uma exposição e indo sem pressa", "Decidindo o almoço enquanto passeio pela feira", "Uma volta no parque com meu cachorro", "Café, janela aberta e algumas páginas de um livro", "Dormir até tarde. Sério", "Pedalando à beira do rio Han", "Primeiro, estender o tapete de ioga", "Dobrando roupa com o rádio ligado", "Garantindo a mesa da janela no café do bairro", "Trocando as cordas do violão e tocando uma música"],
-  "dist": ["A menos de 1 km", "Cerca de 2 km", "Cerca de 3 km", "Cerca de 5 km", "Cerca de 7 km", "Cerca de 9 km"],
-  "q": ["O que você costuma fazer na primeira hora de uma manhã de fim de semana?", "O que você procura primeiro num bairro onde nunca esteve?", "O que mais te fez rir ultimamente?", "Uma coisa que você adora fazer num dia de chuva?"],
-  "radar": ["< 1 km", "~3 km", "~7 km", "~15 km"],
+  "chips": [
+   "Indo a pé até a padaria com uma câmera de filme",
+   "Saindo cedo para pegar a primeira quadra de tênis",
+   "Escolhendo uma exposição e indo sem pressa",
+   "Decidindo o almoço enquanto passeio pela feira",
+   "Uma volta no parque com meu cachorro",
+   "Café, janela aberta e algumas páginas de um livro",
+   "Dormir até tarde. Sério",
+   "Pedalando à beira do rio Han",
+   "Primeiro, estender o tapete de ioga",
+   "Dobrando roupa com o rádio ligado",
+   "Garantindo a mesa da janela no café do bairro",
+   "Trocando as cordas do violão e tocando uma música"
+  ],
+  "dist": [
+   "A menos de 1 km",
+   "Cerca de 2 km",
+   "Cerca de 3 km",
+   "Cerca de 5 km",
+   "Cerca de 7 km",
+   "Cerca de 9 km"
+  ],
+  "q": [
+   "O que você costuma fazer na primeira hora de uma manhã de fim de semana?",
+   "O que você procura primeiro num bairro onde nunca esteve?",
+   "O que mais te fez rir ultimamente?",
+   "Uma coisa que você adora fazer num dia de chuva?"
+  ],
+  "radar": [
+   "< 1 km",
+   "~3 km",
+   "~7 km",
+   "~15 km"
+  ],
   "copied": "Copiado",
   "select": "Selecionado. Copie"
  },
- "msg": {"copy": "Link do app copiado.", "manual": "Selecione o link do app abaixo para copiar.", "intro": "Primeiro, a conversa. Yeonlink."}
+ "msg": {
+  "copy": "Link do app copiado.",
+  "manual": "Selecione o link do app abaixo para copiar.",
+  "intro": "Primeiro, a conversa. Yeonlink."
+ }
 }

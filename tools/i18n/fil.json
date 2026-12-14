@@ -1,5 +1,9 @@
 {
- "code": "fil", "path": "fil", "hreflang": "tl", "ogLocale": "tl_PH", "label": "Filipino",
+ "code": "fil",
+ "path": "fil",
+ "hreflang": "tl",
+ "ogLocale": "tl_PH",
+ "label": "Filipino",
  "meta": {
   "title": "Yeonlink · Sagot muna. Ang dating app na may isang tanong araw-araw",
   "description": "Sagot muna, saka ang mga larawan. Sagutin ang isang tanong bawat araw at basahin ang sagot ng mga taong malapit sa iyo. Ang Yeonlink ay location-based na dating app para sa edad 18 pataas (19 pataas sa Korea).",
@@ -106,7 +110,7 @@
   "Now on the App Store and Google Play": "Nasa App Store at Google Play na",
   "Today, start with an": "Ngayon, magsimula sa isang",
   "answer.": "sagot.",
-  "Yeonlink is on the App Store in 140 countries and regions, and on Google Play in Korea.": "Nasa App Store ang Yeonlink sa 140 bansa at rehiyon, at nasa Google Play sa Korea.",
+  "Yeonlink is on the App Store and Google Play in 140 countries and regions.": "Nasa App Store at Google Play ang Yeonlink sa 140 bansa at rehiyon.",
   "Share with a friend": "Ibahagi sa kaibigan",
   "Copy app link": "Kopyahin ang link ng app",
   "App Store link": "Link ng App Store",
@@ -153,12 +157,46 @@
   "Language": "Wika"
  },
  "L": {
-  "chips": ["Naglalakad papuntang panaderya dala ang film camera", "Maagang lumabas para sa unang tennis court", "Pumili ng isang exhibit at maglakad nang dahan-dahan", "Pumipili ng tanghalian habang nag-iikot sa palengke", "Isang ikot sa park kasama ang aso ko", "Kape, bukas na bintana, at ilang pahina ng libro", "Matulog nang matagal. Seryoso", "Nagbibisikleta sa tabi ng Han River", "Unahin ang paglatag ng yoga mat", "Nagtitiklop ng damit habang may radyo", "Inaabangan ang upuan sa bintana ng kapihan sa kanto", "Nagpalit ng kuwerdas ng gitara at tumugtog ng isang kanta"],
-  "dist": ["Sa loob ng 1 km", "Mga 2 km", "Mga 3 km", "Mga 5 km", "Mga 7 km", "Mga 9 km"],
-  "q": ["Ano ang karaniwan mong ginagawa sa unang oras ng umaga tuwing weekend?", "Ano ang una mong hinahanap sa lugar na hindi mo pa napupuntahan?", "Ano ang pinakanagpatawa sa iyo kamakailan?", "Isang bagay na gustong-gusto mong gawin kapag umuulan?"],
-  "radar": ["< 1 km", "~3 km", "~7 km", "~15 km"],
+  "chips": [
+   "Naglalakad papuntang panaderya dala ang film camera",
+   "Maagang lumabas para sa unang tennis court",
+   "Pumili ng isang exhibit at maglakad nang dahan-dahan",
+   "Pumipili ng tanghalian habang nag-iikot sa palengke",
+   "Isang ikot sa park kasama ang aso ko",
+   "Kape, bukas na bintana, at ilang pahina ng libro",
+   "Matulog nang matagal. Seryoso",
+   "Nagbibisikleta sa tabi ng Han River",
+   "Unahin ang paglatag ng yoga mat",
+   "Nagtitiklop ng damit habang may radyo",
+   "Inaabangan ang upuan sa bintana ng kapihan sa kanto",
+   "Nagpalit ng kuwerdas ng gitara at tumugtog ng isang kanta"
+  ],
+  "dist": [
+   "Sa loob ng 1 km",
+   "Mga 2 km",
+   "Mga 3 km",
+   "Mga 5 km",
+   "Mga 7 km",
+   "Mga 9 km"
+  ],
+  "q": [
+   "Ano ang karaniwan mong ginagawa sa unang oras ng umaga tuwing weekend?",
+   "Ano ang una mong hinahanap sa lugar na hindi mo pa napupuntahan?",
+   "Ano ang pinakanagpatawa sa iyo kamakailan?",
+   "Isang bagay na gustong-gusto mong gawin kapag umuulan?"
+  ],
+  "radar": [
+   "< 1 km",
+   "~3 km",
+   "~7 km",
+   "~15 km"
+  ],
   "copied": "Nakopya",
   "select": "Napili. Pakikopya"
  },
- "msg": {"copy": "Nakopya ang link ng app.", "manual": "Piliin ang link ng app sa ibaba para kopyahin.", "intro": "Usapan muna. Yeonlink."}
+ "msg": {
+  "copy": "Nakopya ang link ng app.",
+  "manual": "Piliin ang link ng app sa ibaba para kopyahin.",
+  "intro": "Usapan muna. Yeonlink."
+ }
 }

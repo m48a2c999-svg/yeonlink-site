@@ -1,5 +1,9 @@
 {
- "code": "zh-Hant", "path": "zh-hant", "hreflang": "zh-Hant", "ogLocale": "zh_TW", "label": "繁體中文",
+ "code": "zh-Hant",
+ "path": "zh-hant",
+ "hreflang": "zh-Hant",
+ "ogLocale": "zh_TW",
+ "label": "繁體中文",
  "meta": {
   "title": "Yeonlink · 先看回答，再看照片。每天一個提問的交友 App",
   "description": "先看回答，再看照片。每天回答一個提問，就能看到附近的人寫了什麼。Yeonlink 是以位置為基礎的交友 App，限 18 歲以上（韓國為 19 歲以上）使用。",
@@ -106,7 +110,7 @@
   "Now on the App Store and Google Play": "現已登上 App Store 與 Google Play",
   "Today, start with an": "今天，從一個",
   "answer.": "回答開始。",
-  "Yeonlink is on the App Store in 140 countries and regions, and on Google Play in Korea.": "Yeonlink 已在 140 個國家和地區的 App Store 上架，Google Play 目前限韓國。",
+  "Yeonlink is on the App Store and Google Play in 140 countries and regions.": "Yeonlink 已在 140 個國家和地區的 App Store 與 Google Play 上架。",
   "Share with a friend": "分享給朋友",
   "Copy app link": "複製 App 連結",
   "App Store link": "App Store 連結",
@@ -153,12 +157,46 @@
   "Language": "語言"
  },
  "L": {
-  "chips": ["帶著底片相機走去麵包店", "一早去搶第一個網球場", "挑一個展覽慢慢走過去", "逛市場順便決定午餐", "帶狗狗繞公園一圈", "開窗、煮咖啡、讀幾頁書", "睡到自然醒。真心的", "沿著漢江騎腳踏車", "先把瑜伽墊鋪好", "開著收音機摺衣服", "搶社區咖啡店的靠窗位", "換好吉他弦彈一首歌"],
-  "dist": ["1 公里內", "約 2 公里", "約 3 公里", "約 5 公里", "約 7 公里", "約 9 公里"],
-  "q": ["週末早上的第一個小時，你通常做什麼？", "到一個沒去過的街區，你會先找什麼？", "最近最讓你笑出來的事是什麼？", "下雨天你最喜歡做的一件事？"],
-  "radar": ["1 公里內", "約 3 公里", "約 7 公里", "約 15 公里"],
+  "chips": [
+   "帶著底片相機走去麵包店",
+   "一早去搶第一個網球場",
+   "挑一個展覽慢慢走過去",
+   "逛市場順便決定午餐",
+   "帶狗狗繞公園一圈",
+   "開窗、煮咖啡、讀幾頁書",
+   "睡到自然醒。真心的",
+   "沿著漢江騎腳踏車",
+   "先把瑜伽墊鋪好",
+   "開著收音機摺衣服",
+   "搶社區咖啡店的靠窗位",
+   "換好吉他弦彈一首歌"
+  ],
+  "dist": [
+   "1 公里內",
+   "約 2 公里",
+   "約 3 公里",
+   "約 5 公里",
+   "約 7 公里",
+   "約 9 公里"
+  ],
+  "q": [
+   "週末早上的第一個小時，你通常做什麼？",
+   "到一個沒去過的街區，你會先找什麼？",
+   "最近最讓你笑出來的事是什麼？",
+   "下雨天你最喜歡做的一件事？"
+  ],
+  "radar": [
+   "1 公里內",
+   "約 3 公里",
+   "約 7 公里",
+   "約 15 公里"
+  ],
   "copied": "已複製",
   "select": "已選取，請複製"
  },
- "msg": {"copy": "已複製 App 連結。", "manual": "請選取下方的 App 連結來複製。", "intro": "比起照片，先從對話開始。Yeonlink。"}
+ "msg": {
+  "copy": "已複製 App 連結。",
+  "manual": "請選取下方的 App 連結來複製。",
+  "intro": "比起照片，先從對話開始。Yeonlink。"
+ }
 }
