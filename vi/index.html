@@ -10,10 +10,6 @@
 <link rel="alternate" hreflang="es" href="https://yeonlink.com/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://yeonlink.com/pt-br/">
 <link rel="alternate" hreflang="fr" href="https://yeonlink.com/fr/">
-<link rel="alternate" hreflang="de" href="https://yeonlink.com/de/">
-<link rel="alternate" hreflang="it" href="https://yeonlink.com/it/">
-<link rel="alternate" hreflang="nl" href="https://yeonlink.com/nl/">
-<link rel="alternate" hreflang="pl" href="https://yeonlink.com/pl/">
 <link rel="alternate" hreflang="tr" href="https://yeonlink.com/tr/">
 <link rel="alternate" hreflang="id" href="https://yeonlink.com/id/">
 <link rel="alternate" hreflang="zh-Hant" href="https://yeonlink.com/zh-hant/">
@@ -366,7 +362,7 @@ footer .biz span{white-space:nowrap}
       <a href="#near">Vị trí</a>
       <a href="#safe">An toàn</a>
       <a href="#support">Hỗ trợ</a>
-      <label class="sr" for="lang">Ngôn ngữ</label><select id="lang" class="langsel" aria-label="Ngôn ngữ"><option value="ko">한국어</option><option value="en">English</option><option value="es">Español</option><option value="pt-BR">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option><option value="zh-Hant">繁體中文</option><option value="vi" selected>Tiếng Việt</option><option value="th">ไทย</option><option value="ms">Bahasa Melayu</option><option value="fil">Filipino</option></select>
+      <label class="sr" for="lang">Ngôn ngữ</label><select id="lang" class="langsel" aria-label="Ngôn ngữ"><option value="ko">한국어</option><option value="en">English</option><option value="es">Español</option><option value="pt-BR">Português</option><option value="fr">Français</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option><option value="zh-Hant">繁體中文</option><option value="vi" selected>Tiếng Việt</option><option value="th">ไทย</option><option value="ms">Bahasa Melayu</option><option value="fil">Filipino</option></select>
       <a class="pill" href="#download">Tải ứng dụng</a>
     </nav>
   </div>
@@ -624,7 +620,7 @@ footer .biz span{white-space:nowrap}
     var nav=(navigator.language||'ko').slice(0,2).toLowerCase();
     var PAGE=document.documentElement.getAttribute('data-page-lang')||'ko';
     applyLang(PAGE, false);
-    document.getElementById('lang').addEventListener('change', function(e){ var v=e.target.value; if(v===PAGE)return; try{ localStorage.setItem('yl_lang', v); }catch(_){} location.href = ({'ko':'/','en':'/en/','es':'/es/','pt-BR':'/pt-br/','fr':'/fr/','de':'/de/','it':'/it/','nl':'/nl/','pl':'/pl/','tr':'/tr/','id':'/id/','zh-Hant':'/zh-hant/','vi':'/vi/','th':'/th/','ms':'/ms/','fil':'/fil/'})[v]||'/'; });
+    document.getElementById('lang').addEventListener('change', function(e){ var v=e.target.value; if(v===PAGE)return; try{ localStorage.setItem('yl_lang', v); }catch(_){} location.href = ({'ko':'/','en':'/en/','es':'/es/','pt-BR':'/pt-br/','fr':'/fr/','tr':'/tr/','id':'/id/','zh-Hant':'/zh-hant/','vi':'/vi/','th':'/th/','ms':'/ms/','fil':'/fil/'})[v]||'/'; });
   })();
 
   /* 복사 */
