@@ -3,3 +3,6 @@ Allow: /
 Disallow: /admin.html
 
 Sitemap: https://yeonlink.com/sitemap.xml
+
+User-agent: *
+Disallow: /aso/
