@@ -1,0 +1,28 @@
+{
+ "base_url": "https://yeonlink.com",
+ "site_name": "연링크 Yeonlink",
+ "publisher": "ELMO COMPANY (연링크)",
+ "lang": "ko",
+ "blog_title": "연링크 매거진",
+ "blog_nav": "매거진",
+ "blog_intro": "사진보다 답이 먼저인 만남 — 대화, 첫 만남, 안전한 데이팅에 관한 이야기.",
+ "default_image": "/img/og.jpg",
+ "nav": [
+  [
+   "앱 받기",
+   "/#download"
+  ]
+ ],
+ "theme": {
+  "bg": "#F3F1EE",
+  "ink": "#2B2740",
+  "mute": "#64626E",
+  "line": "#E2DFE6",
+  "accent": "#5C478B",
+  "font": "Inter,'Noto Sans KR','Apple SD Gothic Neo',sans-serif",
+  "display": "Fredoka,'Jua','Noto Sans KR',sans-serif"
+ },
+ "head_extra": "<link rel=\"icon\" type=\"image/png\" href=\"/img/favicon.png\"><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Noto+Sans+KR:wght@400;500;700&display=swap\" rel=\"stylesheet\">",
+ "cta_html": "<strong>연링크 — 매일 하나의 질문, 답이 먼저 열리는 만남</strong><br>기본 기능 무료 · 만 19세 이상<br><a class=\"btn\" href=\"https://apps.apple.com/app/id6832917150\">App Store</a> <a class=\"btn\" href=\"https://play.google.com/store/apps/details?id=kr.yeongyeolgori.app\">Google Play</a>",
+ "footer": "ELMO COMPANY · 연링크 · <a href=\"/privacy.html\">개인정보처리방침</a>"
+}
