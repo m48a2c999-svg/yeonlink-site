@@ -20,6 +20,7 @@ ROOT = os.getcwd()
 BLOG = os.path.join(ROOT, "blog")
 CFG = json.load(open(os.path.join(BLOG, "config.json"), encoding="utf-8"))
 BASE = CFG["base_url"].rstrip("/")
+P = re.sub(r"^https?://[^/]+", "", BASE)  # path prefix when the site lives in a subfolder
 TODAY = (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))).date()
 
 
@@ -93,6 +94,12 @@ def parse(path):
     return meta
 
 
+def enc(p):
+    u = absu(p.get("image")); ext = u.split("?")[0].rsplit(".", 1)[-1].lower()
+    t = {"jpg": "image/jpeg", "jpeg": "image/jpeg", "png": "image/png", "webp": "image/webp"}.get(ext, "image/jpeg")
+    return f'<enclosure url="{esc(u)}" type="{t}" length="0"/>'
+
+
 def absu(u):
     if not u: return BASE + CFG.get("default_image", "")
     return u if u.startswith("http") else BASE + "/" + u.lstrip("/")
@@ -140,7 +147,7 @@ def page(title, desc, canonical, body, image=None, jsonld=None, ptype="website")
 {ld}
 </head>
 <body>
-<header class="bh"><a href="/">{esc(c['site_name'])}</a><nav><a href="/blog/">{esc(c.get('blog_nav','블로그'))}</a>{nav}</nav></header>
+<header class="bh"><a href="{P}/">{esc(c['site_name'])}</a><nav><a href="{P}/blog/">{esc(c.get('blog_nav','블로그'))}</a>{nav}</nav></header>
 <main>
 {body}
 </main>
@@ -164,7 +171,7 @@ def build():
         url = f"{BASE}/blog/{p['slug']}/"
         tags = "".join(f"<span>#{esc(t)}</span>" for t in p["tags"])
         hero = f'<p><img src="{esc(p["image"])}" alt="{esc(p["title"])}"></p>' if p.get("image") else ""
-        body = (f'<p class="meta"><a href="/blog/">{esc(c["blog_title"])}</a> · <time datetime="{p["date"]}">{p["dt"].strftime(c.get("date_fmt","%Y.%m.%d"))}</time></p>'
+        body = (f'<p class="meta"><a href="{P}/blog/">{esc(c["blog_title"])}</a> · <time datetime="{p["date"]}">{p["dt"].strftime(c.get("date_fmt","%Y.%m.%d"))}</time></p>'
                 f'<h1>{esc(p["title"])}</h1>{hero}{md(p["body"])}'
                 f'<p class="tags">{tags}</p><div class="cta">{c["cta_html"]}</div>')
         ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["description"],
@@ -174,7 +181,7 @@ def build():
         d = os.path.join(BLOG, p["slug"]); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(
             page(f'{p["title"]} | {c["site_name"]}', p["description"], url, body, p.get("image"), ld, "article"))
-    items = "".join(f'<li><a class="t" href="/blog/{p["slug"]}/">{esc(p["title"])}</a><p>{esc(p["description"])}</p>'
+    items = "".join(f'<li><a class="t" href="{P}/blog/{p["slug"]}/">{esc(p["title"])}</a><p>{esc(p["description"])}</p>'
                     f'<p class="meta">{p["dt"].strftime(c.get("date_fmt","%Y.%m.%d"))}</p></li>' for p in posts)
     idx = f'<h1>{esc(c["blog_title"])}</h1><p class="meta">{esc(c["blog_intro"])}</p><ul class="list">{items}</ul>'
     open(os.path.join(BLOG, "index.html"), "w", encoding="utf-8").write(
@@ -182,7 +189,7 @@ def build():
     # RSS
     rss_items = "".join(f"<item><title>{esc(p['title'])}</title><link>{BASE}/blog/{p['slug']}/</link><guid>{BASE}/blog/{p['slug']}/</guid>"
                         f"<pubDate>{datetime.datetime.combine(p['dt'], datetime.time(9)).strftime('%a, %d %b %Y 00:00:00 +0000')}</pubDate>"
-                        f"<description>{esc(p['description'])}</description></item>" for p in posts[:30])
+                        f"<description>{esc(p['description'])}</description>{enc(p)}</item>" for p in posts[:30])
     open(os.path.join(BLOG, "feed.xml"), "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{esc(c["blog_title"])}</title>'
         f'<link>{BASE}/blog/</link><description>{esc(c["blog_intro"])}</description>{rss_items}</channel></rss>\n')
