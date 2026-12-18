@@ -37,3 +37,34 @@ image: /img/og.jpg
 ## 한 줄 정리
 
 좋은 첫 메시지는 **상대의 답에서 한 단어를 집어 와, 질문 하나로 짧게** 시작하는 것입니다. 사진보다 말이 먼저인 만남이 궁금하다면 오늘의 질문에 먼저 답해 보세요.
+
+---
+
+## English — What to say in your first message: start from an answer, not a photo
+
+First messages on dating apps are hard because a few photos give you **nothing to talk about**, so chats stall after "Hi" and "Nice to meet you".
+
+Yeonlink changes the order. Every day everyone gets the same question, and you can read the answers of people nearby only after you answer it yourself. Before you write a word, you already know a paragraph about the other person.
+
+### 1. Pick up one word from their answer
+If today's question is "What do you usually do in the first hour of a weekend morning?" and someone answered "I make coffee and walk around the neighborhood", start there:
+
+- "Do you have a favorite walking route? I like morning walks too."
+- "You brew your own coffee — do you stick to one kind of beans?"
+
+Using a word from their answer shows you actually read it.
+
+### 2. One short question
+The note you attach to a link is up to 120 characters on the free plan. One question and one line about yourself is enough.
+
+### 3. Relate rather than compliment
+"I plan my day at that time too" keeps a conversation going better than "Great answer". Leave looks out of it for now: on Yeonlink, photos are shown only after six messages and only if both people agree.
+
+### 4. Link carefully, chat freely
+A link means "I liked this answer", and a chat opens only when both people link. You get 3 free links a day, so use them on answers you really want to talk about.
+
+### 5. Stop when it feels wrong
+You can report or block anyone in the app at any time, and reports are reviewed within 24 hours.
+
+### In one line
+A good first message **borrows one word from their answer and asks one short question**. Answer today's question first and see who answered nearby.
