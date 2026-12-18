@@ -118,6 +118,9 @@ li{font-size:17px;margin:.25em 0}hr{border:0;border-top:1px solid var(--line);ma
 .cta a.btn{display:inline-block;margin-top:8px;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px}
 ul.list{list-style:none;padding:0}ul.list li{border-bottom:1px solid var(--line);padding:22px 0}ul.list a.t{font-size:20px;font-weight:600;text-decoration:none;color:var(--ink)}
 ul.list p{margin:.3em 0 0;font-size:15px;color:var(--mute)}footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;color:var(--mute);font-size:13px}
+.share{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 8px;align-items:center}.share b{font-size:14px;margin-right:4px}
+.share a,.share button{border:1px solid var(--line);background:transparent;border-radius:99px;padding:7px 14px;font:600 13px inherit;color:var(--ink);text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{border-color:var(--ink)}
 """
 
 
@@ -174,6 +177,18 @@ def page(title, desc, canonical, body, image=None, jsonld=None, ptype="website")
 """
 
 
+def share(url, title):
+    from urllib.parse import quote
+    u, t = quote(url, safe=""), quote(title, safe="")
+    return ('<div class="share"><b>공유하기 · Share</b>'
+            f'<button type="button" onclick="if(navigator.share){{navigator.share({{title:document.title,url:location.href}}).catch(()=>{{}})}}else{{navigator.clipboard.writeText(location.href);this.textContent=\'복사됨 · Copied\'}}">카카오톡·문자 · Share</button>'
+            f'<a href="https://twitter.com/intent/tweet?url={u}&text={t}" target="_blank" rel="noopener">X</a>'
+            f'<a href="https://www.facebook.com/sharer/sharer.php?u={u}" target="_blank" rel="noopener">Facebook</a>'
+            f'<a href="https://www.pinterest.com/pin/create/button/?url={u}&description={t}" target="_blank" rel="noopener">Pinterest</a>'
+            f'<a href="https://social-plugins.line.me/lineit/share?url={u}" target="_blank" rel="noopener">LINE</a>'
+            '<button type="button" onclick="navigator.clipboard.writeText(location.href);this.textContent=\'복사됨 · Copied\'">링크 복사 · Copy link</button></div>')
+
+
 def build():
     posts = []
     pdir = os.path.join(BLOG, "posts")
@@ -190,7 +205,7 @@ def build():
         hero = f'<p><img src="{esc(p["image"])}" alt="{esc(p["title"])}"></p>' if p.get("image") else ""
         body = (f'<p class="meta"><a href="{P}/blog/">{esc(c["blog_title"])}</a> · <time datetime="{p["date"]}">{p["dt"].strftime(c.get("date_fmt","%Y.%m.%d"))}</time></p>'
                 f'<h1>{esc(p["title"])}</h1>{hero}{md(p["body"])}'
-                f'<p class="tags">{tags}</p><div class="cta">{c["cta_html"]}</div>')
+                f'<p class="tags">{tags}</p>{share(url, p["title"])}<div class="cta">{c["cta_html"]}</div>')
         ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["description"],
               "datePublished": p["date"], "dateModified": p["date"], "mainEntityOfPage": url, "image": absu(p.get("image")),
               "author": {"@type": "Organization", "name": c["publisher"]}, "publisher": {"@type": "Organization", "name": c["publisher"]},
