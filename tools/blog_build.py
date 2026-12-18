@@ -51,6 +51,8 @@ def md(text):
         s = line.rstrip()
         if not s.strip():
             flush(); continue
+        if s.strip() == "---":
+            flush(); out.append("<hr>"); continue
         m = re.match(r"^(#{2,4})\s+(.*)", s)
         if m:
             flush(); n = len(m.group(1)); out.append(f"<h{n}>{inline(m.group(2))}</h{n}>"); continue
@@ -103,7 +105,7 @@ a{color:var(--accent)}header.bh{border-bottom:1px solid var(--line);padding:18px
 header.bh a{text-decoration:none;color:var(--ink);font-weight:600;letter-spacing:.02em}header.bh nav a{font-weight:500;margin-left:18px;font-size:14px;color:var(--mute)}
 main{max-width:760px;margin:0 auto;padding:48px 24px 80px}h1{font-family:%(display)s;font-size:clamp(28px,4.4vw,40px);line-height:1.3;margin:.2em 0 .4em}
 h2{font-size:22px;margin:2em 0 .6em;line-height:1.4}h3{font-size:18px;margin:1.6em 0 .4em}p{margin:0 0 1.15em;font-size:17px}
-li{font-size:17px;margin:.25em 0}img{max-width:100%%;height:auto;border-radius:6px}blockquote{margin:1.4em 0;padding:.2em 1.1em;border-left:3px solid var(--accent);color:var(--mute)}
+li{font-size:17px;margin:.25em 0}hr{border:0;border-top:1px solid var(--line);margin:3em 0}img{max-width:100%%;height:auto;border-radius:6px}blockquote{margin:1.4em 0;padding:.2em 1.1em;border-left:3px solid var(--accent);color:var(--mute)}
 .meta{color:var(--mute);font-size:14px}.tags span{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;color:var(--mute)}
 .cta{margin:48px 0 0;padding:22px 24px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.55)}
 .cta a.btn{display:inline-block;margin-top:8px;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px}
