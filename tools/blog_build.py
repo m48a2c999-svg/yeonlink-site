@@ -121,8 +121,25 @@ ul.list p{margin:.3em 0 0;font-size:15px;color:var(--mute)}footer{border-top:1px
 """
 
 
+def fit_title(main, suffix, limit=40):
+    """Naver Search Advisor: titles over 40 chars are flagged; drop the site suffix if needed."""
+    t = f"{main} | {suffix}"
+    return t if len(t) <= limit else main
+
+
+def short_desc(desc, limit=80):
+    """Naver Search Advisor: descriptions over 80 chars are flagged; cut at a word boundary."""
+    if len(desc) <= limit:
+        return desc
+    cut = desc[:limit - 1]
+    if " " in cut:
+        cut = cut[:cut.rfind(" ")]
+    return cut.rstrip(" ,.·—-") + "…"
+
+
 def page(title, desc, canonical, body, image=None, jsonld=None, ptype="website"):
     c = CFG
+    desc = short_desc(desc)
     css = CSS % c["theme"]
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     nav = "".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in c.get("nav", []))
@@ -180,12 +197,12 @@ def build():
               "inLanguage": c.get("lang", "ko"), "keywords": ", ".join(p["tags"])}
         d = os.path.join(BLOG, p["slug"]); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(
-            page(f'{p["title"]} | {c["site_name"]}', p["description"], url, body, p.get("image"), ld, "article"))
+            page(fit_title(p["title"], c["site_name"]), p["description"], url, body, p.get("image"), ld, "article"))
     items = "".join(f'<li><a class="t" href="{P}/blog/{p["slug"]}/">{esc(p["title"])}</a><p>{esc(p["description"])}</p>'
                     f'<p class="meta">{p["dt"].strftime(c.get("date_fmt","%Y.%m.%d"))}</p></li>' for p in posts)
     idx = f'<h1>{esc(c["blog_title"])}</h1><p class="meta">{esc(c["blog_intro"])}</p><ul class="list">{items}</ul>'
     open(os.path.join(BLOG, "index.html"), "w", encoding="utf-8").write(
-        page(f'{c["blog_title"]} | {c["site_name"]}', c["blog_intro"], f"{BASE}/blog/", idx))
+        page(fit_title(c["blog_title"], c["site_name"]), c["blog_intro"], f"{BASE}/blog/", idx))
     # RSS
     rss_items = "".join(f"<item><title>{esc(p['title'])}</title><link>{BASE}/blog/{p['slug']}/</link><guid>{BASE}/blog/{p['slug']}/</guid>"
                         f"<pubDate>{datetime.datetime.combine(p['dt'], datetime.time(9)).strftime('%a, %d %b %Y 00:00:00 +0000')}</pubDate>"
