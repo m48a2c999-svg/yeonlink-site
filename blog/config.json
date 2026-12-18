@@ -22,7 +22,7 @@
   "font": "Inter,'Noto Sans KR','Apple SD Gothic Neo',sans-serif",
   "display": "Fredoka,'Jua','Noto Sans KR',sans-serif"
  },
- "head_extra": "<link rel=\"icon\" type=\"image/png\" href=\"/img/favicon.png\"><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Noto+Sans+KR:wght@400;500;700&display=swap\" rel=\"stylesheet\">",
+ "head_extra": "<link rel=\"icon\" type=\"image/png\" href=\"/img/favicon.png\"><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Noto+Sans+KR:wght@400;500;700&display=swap\" rel=\"stylesheet\"><script src=\"https://m48a2c999-svg.github.io/data/elmo-switcher.js\" defer></script>",
  "cta_html": "<strong>연링크 — 매일 하나의 질문, 답이 먼저 열리는 만남</strong><br>기본 기능 무료 · 만 19세 이상<br><a class=\"btn\" href=\"https://apps.apple.com/app/id6832917150\">App Store</a> <a class=\"btn\" href=\"https://play.google.com/store/apps/details?id=kr.yeongyeolgori.app\">Google Play</a>",
  "footer": "ELMO COMPANY · 연링크 · <a href=\"/privacy.html\">개인정보처리방침</a><br><a href=\"https://www.instagram.com/yeonlink.kr/\">Instagram</a> · <a href=\"https://blog.naver.com/yeonlink_official\">네이버 블로그</a> · <a href=\"https://yeonlinkmagazine.blogspot.com\">블로거</a> · <a href=\"https://m48a2c999-svg.github.io/brands/\">ELMO COMPANY 브랜드</a> · <a href=\"https://m48a2c999-svg.github.io/elmo/\">ELMO | Space Director</a>"
 }
