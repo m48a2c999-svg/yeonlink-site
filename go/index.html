@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>연링크 Yeonlink</title>
+<style>
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f4f1fb;color:#2b2540;text-align:center;padding:24px;box-sizing:border-box}
+h1{font-size:22px;margin:0}
+p{margin:0;color:#6a6480;font-size:15px}
+a.b{display:block;width:240px;padding:14px 0;border-radius:14px;background:#5b4bd6;color:#fff;text-decoration:none;font-weight:700}
+a.g{background:#fff;color:#5b4bd6;border:1px solid #d9d3f3}
+</style>
+</head>
+<body>
+<h1>연링크 · 사진보다 답이 먼저인 만남</h1>
+<p>스토어로 이동하고 있어요.</p>
+<a class="b" id="ios" href="https://apps.apple.com/app/id6832917150">App Store에서 받기</a>
+<a class="b g" id="and" href="https://play.google.com/store/apps/details?id=kr.yeongyeolgori.app">Google Play에서 받기</a>
+<p><a href="https://yeonlink.com/" style="color:#6a6480">yeonlink.com</a></p>
+<script>
+(function(){
+  // 포스터·초대 QR 전용 이동 페이지. ?c=이름 은 어디서 왔는지 구분용(영문·숫자·-·_ 만, 개인정보 없음).
+  var c=(new URLSearchParams(location.search).get('c')||'qr').replace(/[^a-zA-Z0-9_-]/g,'').slice(0,24)||'qr';
+  var and='https://play.google.com/store/apps/details?id=kr.yeongyeolgori.app&referrer='+encodeURIComponent('utm_source=qr&utm_medium=offline&utm_campaign='+c);
+  var ios='https://apps.apple.com/app/id6832917150';
+  document.getElementById('and').href=and;
+  var ua=navigator.userAgent||'';
+  if(/Android/i.test(ua)) location.replace(and);
+  else if(/iPhone|iPad|iPod/i.test(ua)) location.replace(ios);
+})();
+</script>
+</body>
+</html>
