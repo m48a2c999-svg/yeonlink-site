@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="apple-itunes-app" content="app-id=6832917150">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>오늘의 질문 · 연링크 Yeonlink</title>
+<link rel="canonical" href="https://yeonlink.com/today/">
+<meta name="description" content="매일 하나씩 열리는 연링크 오늘의 질문. 설치 없이 바로 답을 적고, 내 답을 카드로 만들어 공유해 보세요.">
+<meta property="og:title" content="오늘의 질문 · 연링크 Yeonlink">
+<meta property="og:description" content="매일 하나의 질문. 답을 적으면 카드로 만들어 드려요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yeonlink.com/today/">
+<meta property="og:image" content="https://yeonlink.com/img/og.jpg">
+<meta property="og:site_name" content="연링크 Yeonlink">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F3F1EE">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&family=Jua&family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap">
+<style>
+/* 연링크 웹 '오늘의 질문' — 메인 페이지(index.html)와 같은 색·글꼴. 한 화면에 질문 → 답 → 카드 → 앱으로 이어진다. */
+:root{
+  --pearl:#F3F1EE; --paper:#FFFFFF; --ink:#2B2740; --muted:#64626E; --line:#E2DFE6;
+  --lilac:#E3DCFF; --sky:#D5EAFB; --blush:#F7DDD5; --mint:#DAEEE4;
+  --violet:#5C478B; --violet-deep:#2E2147; --dot:#8668BB;
+  --f-body:Inter,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;
+  --f-display:Fredoka,"Jua","Noto Sans KR",sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--pearl);color:var(--ink);font-family:var(--f-body);line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;
+  background-image:radial-gradient(60vw 60vw at 100% -10%,rgba(213,234,251,.9),transparent 60%),radial-gradient(70vw 70vw at -20% 30%,rgba(227,220,255,.85),transparent 62%),radial-gradient(60vw 60vw at 110% 85%,rgba(247,221,213,.8),transparent 60%);
+  background-attachment:fixed}
+a{color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px)) 0 max(20px,env(safe-area-inset-right,0px))}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;padding-top:env(safe-area-inset-top,0px)}
+.word{font-family:var(--f-display);font-weight:600;font-size:24px;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+.word i{font-style:normal;color:var(--dot)}
+.word small{font-family:var(--f-body);font-size:13px;font-weight:600;color:var(--muted)}
+.bar nav{display:flex;gap:4px;align-items:center}
+.bar nav a{font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border-radius:999px}
+.bar nav a.pill{background:var(--ink);color:#fff}
+.bar nav a.pill:hover{background:var(--violet-deep)}
+main{padding:28px 0 56px}
+.eyebrow{margin:0 0 14px;font-size:14px;font-weight:700;color:var(--violet);letter-spacing:.01em;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot)}
+h1{margin:0;font-family:var(--f-display);font-weight:600;font-size:clamp(30px,7.6vw,46px);line-height:1.22;letter-spacing:-.02em;text-wrap:balance}
+.lead{margin:16px 0 0;color:var(--muted);font-size:16px}
+.box{margin-top:26px;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.9);border-radius:28px;padding:18px;box-shadow:0 18px 50px -28px rgba(46,33,71,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+label.lb{display:block;font-size:13px;font-weight:700;color:var(--violet);margin:2px 4px 8px}
+textarea{display:block;width:100%;min-height:132px;resize:vertical;border:1px solid var(--line);border-radius:18px;padding:14px 16px;font:500 17px/1.6 var(--f-body);color:var(--ink);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
+textarea::placeholder{color:#9a98a6}
+textarea:focus{border-color:var(--dot);box-shadow:0 0 0 4px rgba(134,104,187,.16)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.cnt{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-left:4px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--ink);color:#fff;font:700 16px/1 var(--f-body);text-decoration:none;border:0;cursor:pointer;transition:transform .3s var(--ease),background .2s}
+.cta:hover{transform:translateY(-2px);background:var(--violet-deep)}
+.cta:disabled{opacity:.38;cursor:default;transform:none;background:var(--ink)}
+.cta.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.cta.ghost:hover{background:#fff;border-color:var(--dot)}
+.note{margin:12px 4px 0;font-size:13px;color:var(--muted)}
+#result{margin-top:34px}
+#result[hidden]{display:none}
+.cardwrap{display:flex;justify-content:center}
+.cardwrap img{display:block;width:min(100%,380px);height:auto;border-radius:24px;box-shadow:0 30px 70px -34px rgba(46,33,71,.6)}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.hint{text-align:center;margin:10px 0 0;font-size:13px;color:var(--muted)}
+.next{margin-top:34px;background:var(--violet-deep);color:#fff;border-radius:28px;padding:26px 22px 24px;text-align:center}
+.next h2{margin:0;font-family:var(--f-display);font-weight:600;font-size:clamp(22px,5.6vw,28px);line-height:1.3;text-wrap:balance}
+.next p{margin:12px auto 0;max-width:30em;color:rgba(255,255,255,.78);font-size:15px}
+.stores{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.stores a{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px 0 18px;border-radius:999px;background:#fff;color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;transition:transform .3s var(--ease)}
+.stores a:hover{transform:translateY(-2px)}
+.stores svg{width:22px;height:22px;flex:none}
+.stores .sub{display:block;font-size:11px;font-weight:600;opacity:.65;line-height:1.1}
+.stores .t{display:block;line-height:1.2}
+.sec{margin-top:46px}
+.sec h2{margin:0 0 14px;font-family:var(--f-display);font-weight:600;font-size:22px}
+.past{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.past li{display:flex;gap:14px;align-items:baseline;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.85);border-radius:18px;padding:13px 16px}
+.past time{flex:none;min-width:3.6em;font-size:13px;font-weight:700;color:var(--violet);font-variant-numeric:tabular-nums}
+.past span{font-size:15.5px;font-weight:500}
+.about{color:var(--muted);font-size:15px}
+.about p{margin:0 0 10px}
+footer{border-top:1px solid var(--line);padding:22px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:13px;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media (max-width:420px){.bar nav a.lang{padding:8px 8px}.row{flex-wrap:wrap}.row .cta{flex:1 1 auto}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="bar">
+    <a class="word" href="https://yeonlink.com/" aria-label="연링크 Yeonlink 처음으로">Yeonlink<i>.</i><small data-t="brand">연링크</small></a>
+    <nav aria-label="사이트">
+      <a class="lang" id="langlink" href="?lang=en" hreflang="en">English</a>
+      <a class="pill" id="getapp" href="https://yeonlink.com/go/?c=today" data-t="get">앱 받기</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow" id="day">오늘의 질문</p>
+  <h1 id="q" aria-live="polite">&nbsp;</h1>
+  <p class="lead" data-t="lead">매일 하나의 질문이 모두에게 열려요. 답을 적으면 카드로 만들어 드려요.</p>
+
+  <form class="box" id="form" autocomplete="off">
+    <label class="lb" for="ans" data-t="mine">내 답</label>
+    <textarea id="ans" maxlength="200" placeholder="한두 문장이면 충분해요" data-ph="ph"></textarea>
+    <div class="row">
+      <span class="cnt" id="cnt" aria-live="off">0 / 200</span>
+      <button class="cta" id="make" type="submit" disabled data-t="make">내 답 카드 만들기</button>
+    </div>
+    <p class="note" data-t="note">답은 이 기기 안에서만 카드로 만들어져요. 서버로 보내거나 저장하지 않아요.</p>
+  </form>
+
+  <section id="result" hidden aria-live="polite">
+    <div class="cardwrap"><img id="card" alt="" width="1080" height="1350"></div>
+    <div class="ctas">
+      <button class="cta" id="share" type="button" data-t="share">공유하기</button>
+      <a class="cta ghost" id="save" download="yeonlink-answer.png" href="#" data-t="save">이미지 저장</a>
+    </div>
+    <p class="hint" data-t="hint">이미지를 길게 눌러 저장할 수도 있어요.</p>
+
+    <div class="next">
+      <h2 data-t="nexth">근처 사람들은 뭐라고 답했을까요?</h2>
+      <p data-t="nextp">연링크 앱에서는 같은 질문에 답한 근처 사람들의 답을 읽고, 마음에 닿는 답에 고리를 걸어 대화를 시작해요.</p>
+      <div class="stores">
+        <a id="ios" href="https://apps.apple.com/app/id6832917150" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.63c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.21 1.1-.04 1.52-.71 2.85-.71s1.71.71 2.88.69c1.19-.02 1.94-1.08 2.67-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.31-.89-2.33-3.54zM14.2 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg>
+          <span><span class="sub">Download on the</span><span class="t">App Store</span></span></a>
+        <a id="and" href="https://play.google.com/store/apps/details?id=kr.yeongyeolgori.app" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.2 2.6c-.3.3-.5.8-.5 1.4v16c0 .6.2 1.1.5 1.4l8.9-9.4L4.2 2.6zm10.2 8.1 2.5-2.6L6.2 2.1l8.2 8.6zm0 2.6-8.2 8.6 10.7-6-2.5-2.6zm6-2.2-2.3-1.3-2.8 2.9 2.8 2.9 2.3-1.3c.9-.5.9-2.7 0-3.2z"/></svg>
+          <span><span class="sub">Get it on</span><span class="t">Google Play</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-past">
+    <h2 id="h-past" data-t="past">지난 질문</h2>
+    <ul class="past" id="past"></ul>
+  </section>
+
+  <section class="sec about" aria-labelledby="h-about">
+    <h2 id="h-about" style="color:var(--ink)" data-t="abouth">연링크는</h2>
+    <p data-t="about1">사진보다 답이 먼저인 만남 앱이에요. 매일 같은 질문이 모두에게 열리고, 내 답을 먼저 남겨야 근처 사람들의 답을 볼 수 있어요.</p>
+    <p data-t="about2">그래서 사진을 넘기는 대신 말을 읽게 됩니다. 마음에 닿는 답에 서로 고리를 걸면 대화가 시작돼요.</p>
+    <p><a href="https://yeonlink.com/" data-t="more">연링크 더 알아보기 →</a></p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <nav aria-label="정책">
+    <a href="https://yeonlink.com/" data-t="home">연링크 홈</a>
+    <a href="https://yeonlink.com/blog/" data-t="mag">연링크 매거진</a>
+    <a href="https://yeonlink.com/privacy.html" data-t="priv">개인정보처리방침</a>
+    <a href="https://yeonlink.com/terms.html" data-t="terms">이용약관</a>
+  </nav>
+  <div data-t="foot">© 2026 ELMO COMPANY. 연링크는 만 19세 이상만 이용할 수 있어요.</div>
+</footer>
+
+<script src="q.js"></script>
+<script src="qrcode.js"></script>
+<script>
+(function(){
+  'use strict';
+  var D=window.YL_Q, $=function(id){return document.getElementById(id)};
+  /* ---------- 언어: ?lang=ko|en 이 먼저, 없으면 브라우저 언어(한국어가 아니면 영어) ---------- */
+  var qs=new URLSearchParams(location.search), pl=(qs.get('lang')||'').toLowerCase();
+  var nav=String((navigator.languages&&navigator.languages[0])||navigator.language||'ko').toLowerCase();
+  var LANG=(pl==='en'||pl==='ko')?pl:(nav.indexOf('ko')===0?'ko':'en');
+  var T={
+    ko:{title:'오늘의 질문 · 연링크 Yeonlink',label:'오늘의 질문',mineCard:'내 답변',tag:'사진보다 답이 먼저인 만남',shareText:'연링크에서 답하고, 가까운 사람들의 답을 읽어 보세요.',other:'English',wd:['일요일','월요일','화요일','수요일','목요일','금요일','토요일']},
+    en:{title:"Today's question · Yeonlink",label:"Today's question",mineCard:'My answer',tag:'Answers first, photos later',shareText:'Answer on Yeonlink and read what people near you said.',other:'한국어',
+      brand:'',get:'Get the app',lead:'One question opens for everyone each day. Write your answer and we\u2019ll turn it into a card.',mine:'My answer',ph:'A sentence or two is plenty',make:'Make my answer card',
+      note:'Your answer is turned into a card on this device only. Nothing is sent to or stored on a server.',share:'Share',save:'Save image',hint:'You can also press and hold the image to save it.',
+      nexth:'What did people near you say?',nextp:'In the Yeonlink app you read answers from people nearby who answered the same question, and start a conversation by linking with the one that speaks to you.',
+      past:'Earlier questions',abouth:'About Yeonlink',about1:'Yeonlink is a dating app where answers come before photos. Everyone gets the same question each day, and you see answers from people nearby only after you leave your own.',
+      about2:'So instead of swiping through photos, you read words. When two people link with each other\u2019s answers, a conversation starts.',more:'Learn more about Yeonlink \u2192',
+      home:'Yeonlink home',mag:'Yeonlink magazine',priv:'Privacy policy',terms:'Terms',foot:'\u00a9 2026 ELMO COMPANY. Yeonlink is for adults only (19+ in Korea, 18+ elsewhere).'}
+  };
+  var t=T[LANG];
+  if(LANG==='en'){
+    document.documentElement.lang='en';document.title=t.title;
+    document.querySelectorAll('[data-t]').forEach(function(el){var k=el.getAttribute('data-t');if(t[k]!=null)el.textContent=t[k]});
+    $('ans').placeholder=t.ph;
+  }
+  var ll=$('langlink');ll.textContent=t.other;ll.href=LANG==='en'?'?lang=ko':'?lang=en';ll.hreflang=LANG==='en'?'ko':'en';
+  if(LANG==='en'){var pv=document.querySelector('footer a[data-t="priv"]');if(pv)pv.href='https://yeonlink.com/en.html'}
+
+  /* ---------- 날짜와 질문: 서버(0023 _question_for)와 같은 규칙 ---------- */
+  function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+  function qidFor(d){var k=ymd(d);if(D.fixed[k])return D.fixed[k];
+    var b=D.base.split('-'),n=D.active.length,days=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(+b[0],b[1]-1,+b[2]))/864e5);
+    return D.active[((days%n)+n)%n]}
+  function qText(d){var p=D.q[String(qidFor(d))]||['',''];return LANG==='en'?(p[1]||p[0]):p[0]}
+  function dayLabel(d,short){
+    if(LANG==='en')return d.toLocaleDateString('en-US',short?{month:'short',day:'numeric'}:{weekday:'long',month:'long',day:'numeric'});
+    return short?(d.getMonth()+1)+'.'+d.getDate():(d.getMonth()+1)+'월 '+d.getDate()+'일 '+t.wd[d.getDay()]}
+  var now=new Date(), TODAY=new Date(now.getFullYear(),now.getMonth(),now.getDate()), Q=qText(TODAY), KEY='yl.today.'+ymd(TODAY);
+  $('day').textContent=dayLabel(TODAY)+' · '+t.label;
+  $('q').textContent=Q;
+  var past=$('past'),from=D.from.split('-'),first=new Date(+from[0],from[1]-1,+from[2]);
+  for(var i=1;i<=6;i++){var d=new Date(TODAY.getFullYear(),TODAY.getMonth(),TODAY.getDate()-i);if(d<first)break;
+    var li=document.createElement('li'),tm=document.createElement('time'),sp=document.createElement('span');
+    tm.dateTime=ymd(d);tm.textContent=dayLabel(d,true);sp.textContent=qText(d);li.appendChild(tm);li.appendChild(sp);past.appendChild(li)}
+
+  /* ---------- 스토어 링크 ---------- */
+  $('and').href='https://play.google.com/store/apps/details?id=kr.yeongyeolgori.app&referrer='+encodeURIComponent('utm_source=yeonlink.com&utm_medium=web&utm_campaign=today');
+
+  /* ---------- 입력 ---------- */
+  var ta=$('ans'),btn=$('make'),cnt=$('cnt');
+  function sync(){var v=ta.value;cnt.textContent=v.length+' / 200';btn.disabled=!v.trim()}
+  try{var sv=localStorage.getItem(KEY);if(sv)ta.value=sv}catch(e){}
+  sync();
+  ta.addEventListener('input',function(){sync();try{localStorage.setItem(KEY,ta.value)}catch(e){}});
+
+  /* ---------- 카드 그리기(앱의 '내 답 카드'와 같은 모양) ---------- */
+  var FF='"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif';
+  function tokens(text){text=String(text).replace(/\s+/g,' ').trim();
+    try{if(window.Intl&&Intl.Segmenter){return Array.from(new Intl.Segmenter(undefined,{granularity:'word'}).segment(text),function(s){return s.segment})}}catch(e){}
+    return text.split(/(\s+)/)}
+  function wrap(x,text,maxW){var tk=tokens(text),out=[],line='';
+    for(var i=0;i<tk.length;i++){var s=line+tk[i];
+      if(x.measureText(s.trim()).width>maxW&&line.trim()){out.push(line.trim());line=tk[i].trim()?tk[i]:''}else line=s}
+    if(line.trim())out.push(line.trim());
+    /* 띄어쓰기 없이 긴 낱말은 글자 단위로 자른다 */
+    var fin=[];out.forEach(function(l){if(x.measureText(l).width<=maxW){fin.push(l);return}
+      var cur='';Array.from(l).forEach(function(ch){if(x.measureText(cur+ch).width>maxW&&cur){fin.push(cur);cur=ch}else cur+=ch});if(cur)fin.push(cur)});
+    return fin}
+  function fit(x,text,maxW,maxH,lh,size,minSize,weight){var s=size,lines;
+    for(;s>=minSize;s-=2){x.font=weight+' '+s+'px '+FF;lines=wrap(x,text,maxW);if(lines.length*s*lh<=maxH)break}
+    if(s<minSize){s=minSize;x.font=weight+' '+s+'px '+FF;lines=wrap(x,text,maxW)}
+    var maxL=Math.max(1,Math.floor(maxH/(s*lh)));if(lines.length>maxL){lines=lines.slice(0,maxL);lines[maxL-1]=lines[maxL-1].replace(/.$/,'')+'…'}
+    return {lines:lines,size:s}}
+  function rr(x,X,Y,W,H,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+W,Y,X+W,Y+H,r);x.arcTo(X+W,Y+H,X,Y+H,r);x.arcTo(X,Y+H,X,Y,r);x.arcTo(X,Y,X+W,Y,r);x.closePath()}
+  function drawQR(x,X,Y,S){try{if(typeof qrcode!=='function')return false;
+    var q=qrcode(0,'M');q.addData('https://yeonlink.com/go/?c=card');q.make();var n=q.getModuleCount(),pad=14,cs=(S-pad*2)/n;
+    x.fillStyle='#ffffff';rr(x,X,Y,S,S,22);x.fill();
+    x.fillStyle='#2c2440';for(var i=0;i<n;i++)for(var j=0;j<n;j++)if(q.isDark(i,j))x.fillRect(Math.floor(X+pad+j*cs),Math.floor(Y+pad+i*cs),Math.ceil(cs),Math.ceil(cs));
+    return true}catch(e){return false}}
+  function makeCard(q,ans){
+    var W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');
+    var g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#efe9ff');g.addColorStop(.55,'#f6efff');g.addColorStop(1,'#ffeef3');x.fillStyle=g;x.fillRect(0,0,W,H);
+    var blob=function(cx,cy,r,col){var rg=x.createRadialGradient(cx,cy,0,cx,cy,r);rg.addColorStop(0,col);rg.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=rg;x.beginPath();x.arc(cx,cy,r,0,Math.PI*2);x.fill()};
+    blob(900,180,360,'rgba(160,190,255,.55)');blob(160,1180,420,'rgba(255,190,215,.55)');
+    var M=96,pad=56,TOP=110,QS=176,BOTTOM=H-96-QS-40;x.textBaseline='top';/* 답 상자가 아래 QR과 겹치지 않게 */
+    var qf=fit(x,q,W-M*2,330,1.3,64,40,'800');var qH=qf.lines.length*qf.size*1.3;
+    var af=fit(x,ans,W-M*2-pad*2,BOTTOM-TOP-60-qH-56-pad*2-60,1.5,46,28,'500');var boxH=pad*2+60+af.lines.length*af.size*1.5;
+    var total=60+qH+56+boxH,y=TOP+Math.max(0,(BOTTOM-TOP-total)/2);
+    x.fillStyle='#625078';x.font='600 30px Inter,'+FF;x.fillText(t.label,M,y);y+=60;
+    x.fillStyle='#3d2f63';x.font='800 '+qf.size+'px '+FF;qf.lines.forEach(function(l){x.fillText(l,M,y);y+=qf.size*1.3});
+    y+=56;var boxTop=y,bx=M,bw=W-M*2;
+    x.fillStyle='rgba(255,255,255,.8)';rr(x,bx,boxTop,bw,boxH,44);x.fill();
+    x.fillStyle='#8a7aa8';x.font='600 28px Inter,'+FF;x.fillText(t.mineCard,bx+pad,boxTop+pad);
+    x.fillStyle='#2c2440';x.font='500 '+af.size+'px '+FF;var ay=boxTop+pad+60;af.lines.forEach(function(l){x.fillText(l,bx+pad,ay);ay+=af.size*1.5});
+    var fy=H-180;var tg=x.createLinearGradient(M,0,M+360,0);tg.addColorStop(0,'#6a5acd');tg.addColorStop(1,'#4a90d9');x.fillStyle=tg;x.font='800 56px Inter,Arial,sans-serif';x.fillText('Yeonlink',M,fy);
+    var qx=W-M-QS,qy=H-96-QS,qok=drawQR(x,qx,qy,QS);
+    var tl=t.tag+'  ·  yeonlink.com',tmax=(qok?qx-32:W-M)-M,ts=30;
+    for(;ts>20;ts-=2){x.font='500 '+ts+'px Inter,'+FF;if(x.measureText(tl).width<=tmax)break}
+    x.fillStyle='#625078';x.fillText(tl,M,fy+76);
+    return c}
+  function fontsReady(text){
+    if(!document.fonts||!document.fonts.load)return Promise.resolve();
+    var all=text+t.label+t.mineCard+t.tag+'…·';
+    var jobs=[document.fonts.load('800 64px "Noto Sans KR"',all),document.fonts.load('500 46px "Noto Sans KR"',all),document.fonts.load('600 30px Inter',all),document.fonts.load('800 56px Inter','Yeonlink'),document.fonts.load('500 30px Inter',all)];
+    var guard=new Promise(function(r){setTimeout(r,3500)});
+    return Promise.race([Promise.all(jobs).catch(function(){}),guard])}
+
+  var canvas=null,blobFile=null;
+  $('form').addEventListener('submit',function(e){
+    e.preventDefault();var a=ta.value.replace(/\s+/g,' ').trim();if(!a)return;
+    btn.disabled=true;
+    fontsReady(Q+a).then(function(){
+      canvas=makeCard(Q,a);
+      var url=canvas.toDataURL('image/png'),img=$('card');
+      img.src=url;img.alt=t.label+': '+Q+' — '+a;$('save').href=url;
+      blobFile=null;try{canvas.toBlob(function(b){if(b)blobFile=new File([b],'yeonlink-answer.png',{type:'image/png'})},'image/png')}catch(_){}
+      var sec=$('result');sec.hidden=false;btn.disabled=false;
+      try{sec.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}catch(_){sec.scrollIntoView()}
+    });
+  });
+  $('share').addEventListener('click',function(){
+    var text=t.label+' · “'+Q+'”\n'+t.shareText+'\nhttps://yeonlink.com/today/';
+    try{
+      if(blobFile&&navigator.canShare&&navigator.canShare({files:[blobFile]})){navigator.share({files:[blobFile],text:text}).catch(function(){});return}
+      if(navigator.share){navigator.share({text:text,url:'https://yeonlink.com/today/'}).catch(function(){});return}
+    }catch(_){}
+    $('save').click();
+  });
+})();
+</script>
+</body>
+</html>
