@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://yeonlink.com/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://yeonlink.com/today/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://yeonlink.com/questions/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://yeonlink.com/en/questions/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://yeonlink.com/en/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://yeonlink.com/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://yeonlink.com/en.html</loc><lastmod>2026-12-17</lastmod></url>

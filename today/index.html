@@ -146,6 +146,7 @@ footer a:hover{text-decoration:underline}
   <section class="sec" aria-labelledby="h-past">
     <h2 id="h-past" data-t="past">지난 질문</h2>
     <ul class="past" id="past"></ul>
+    <p style="margin:14px 4px 0;font-size:15px"><a id="allq" href="https://yeonlink.com/questions/" data-t="allq">질문 90가지 모두 보기 →</a></p>
   </section>
 
   <section class="sec about" aria-labelledby="h-about">
@@ -182,7 +183,7 @@ footer a:hover{text-decoration:underline}
       brand:'',get:'Get the app',lead:'One question opens for everyone each day. Write your answer and we\u2019ll turn it into a card.',mine:'My answer',ph:'A sentence or two is plenty',make:'Make my answer card',
       note:'Your answer is turned into a card on this device only. Nothing is sent to or stored on a server.',share:'Share',save:'Save image',hint:'You can also press and hold the image to save it.',
       nexth:'What did people near you say?',nextp:'In the Yeonlink app you read answers from people nearby who answered the same question, and start a conversation by linking with the one that speaks to you.',
-      past:'Earlier questions',abouth:'About Yeonlink',about1:'Yeonlink is a dating app where answers come before photos. Everyone gets the same question each day, and you see answers from people nearby only after you leave your own.',
+      past:'Earlier questions',allq:'See all 90 questions \u2192',abouth:'About Yeonlink',about1:'Yeonlink is a dating app where answers come before photos. Everyone gets the same question each day, and you see answers from people nearby only after you leave your own.',
       about2:'So instead of swiping through photos, you read words. When two people link with each other\u2019s answers, a conversation starts.',more:'Learn more about Yeonlink \u2192',
       home:'Yeonlink home',mag:'Yeonlink magazine',priv:'Privacy policy',terms:'Terms',foot:'\u00a9 2026 ELMO COMPANY. Yeonlink is for adults only (19+ in Korea, 18+ elsewhere).'}
   };
@@ -193,7 +194,7 @@ footer a:hover{text-decoration:underline}
     $('ans').placeholder=t.ph;
   }
   var ll=$('langlink');ll.textContent=t.other;ll.href=LANG==='en'?'?lang=ko':'?lang=en';ll.hreflang=LANG==='en'?'ko':'en';
-  if(LANG==='en'){var pv=document.querySelector('footer a[data-t="priv"]');if(pv)pv.href='https://yeonlink.com/en.html'}
+  if(LANG==='en'){var pv=document.querySelector('footer a[data-t="priv"]');if(pv)pv.href='https://yeonlink.com/en.html';var aq=$('allq');if(aq)aq.href='https://yeonlink.com/en/questions/'}
 
   /* ---------- 날짜와 질문: 서버(0023 _question_for)와 같은 규칙 ---------- */
   function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
