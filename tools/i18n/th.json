@@ -118,7 +118,7 @@
   "Copy": "คัดลอก",
   "Email help@yeonlink.com. We reply within one business day and review reports within 24 hours.": "อีเมลถึง help@yeonlink.com เราตอบกลับภายในหนึ่งวันทำการ และตรวจสอบการรายงานภายใน 24 ชั่วโมง",
   "How do I delete my account?": "ลบบัญชีได้อย่างไร",
-  "In the app, open the Me tab and choose Account → Delete account. Your answers, links, chats and photos are deleted together and can't be restored.": "ในแอป เปิดแท็บ ฉัน แล้วเลือก บัญชี → ลบบัญชี คำตอบ สายใย แชต และรูปของคุณจะถูกลบพร้อมกันและกู้คืนไม่ได้",
+  "In the app, open the Me tab and choose Account → Delete account. Your answers, links, chats and photos are deleted together and can't be restored. Only a few records, such as payments and reports, are kept separately for a set period and then erased.": "ในแอป เปิดแท็บ ฉัน แล้วเลือก บัญชี → ลบบัญชี คำตอบ สายใย แชต และรูปของคุณจะถูกลบพร้อมกันและกู้คืนไม่ได้ มีเพียงข้อมูลบางส่วน เช่น ประวัติการชำระเงินและการรายงาน ที่เก็บแยกไว้ตามระยะเวลาที่กำหนดแล้วจึงลบ",
   "Can others see my exact location?": "คนอื่นเห็นตำแหน่งที่แน่นอนของฉันไหม",
   "No. Location is stored rounded to about 1 km, and others see only a range like \"about 3 km\" and a blurred direction. You can also turn location off in settings.": "ไม่เห็น ตำแหน่งจะถูกปัดเป็นประมาณ 1 กม. ก่อนบันทึก คนอื่นจะเห็นแค่ช่วงอย่าง \"ประมาณ 3 กม.\" และทิศทางที่เบลอไว้ คุณยังปิดตำแหน่งได้ในการตั้งค่า",
   "When are photos revealed?": "รูปจะเปิดเผยเมื่อไร",

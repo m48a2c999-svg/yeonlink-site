@@ -7,7 +7,7 @@
 제목·대표 주소·처음 여는 탭만 다르다. 한 곳만 고치면 나머지가 낡으므로
 정책 문구를 고친 뒤에는 반드시 이 스크립트를 돌린다:  python3 tools/sync_policy_pages.py
 --check 를 붙이면 고치지 않고 서로 다른지만 검사한다(다르면 종료코드 1)."""
-import sys, pathlib
+import re, sys, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 src = (root / 'privacy.html').read_text(encoding='utf-8')
 pages = {
@@ -23,6 +23,10 @@ def make(title, view):
                      ("if(views.indexOf(h)<0)h='privacy';", f"if(views.indexOf(h)<0)h='{view}';")]:
         assert s.count(old) == 1, old
         s = s.replace(old, new)
+    # 페이지마다 큰 제목(h1)은 하나만: 처음 여는 탭의 제목만 h1 로 둔다
+    s = re.sub(r'<h1 id="t-privacy">(.*?)</h1>', r'<h2 class="h1" id="t-privacy">\1</h2>', s)
+    s, n = re.subn(rf'<h2 class="h1" id="t-{view}">(.*?)</h2>', r'<h1 id="t-' + view + r'">\1</h1>', s)
+    assert n == 1, view
     return s
 bad = 0
 for name, (title, view) in pages.items():
