@@ -9,6 +9,8 @@ CSS = io.open('today/index.html', encoding='utf-8').read().split('<style>')[1].s
 EXTRA = """
 .ql{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:8px;counter-reset:q}
 .ql li{counter-increment:q;display:flex;gap:14px;align-items:baseline;background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.88);border-radius:18px;padding:13px 16px;font-size:16px;font-weight:500}
+.ql li a{text-decoration:none;flex:1}
+.ql li a:hover{text-decoration:underline;text-decoration-color:var(--dot);text-underline-offset:3px}
 .ql li::before{content:counter(q);flex:none;min-width:1.9em;font-size:13px;font-weight:700;color:var(--violet);font-variant-numeric:tabular-nums}
 .mid{margin:22px 0;background:var(--violet-deep);color:#fff;border-radius:24px;padding:22px 20px;text-align:center}
 .mid p{margin:0 0 14px;font-family:var(--f-display);font-weight:600;font-size:20px;line-height:1.35;text-wrap:balance}
@@ -42,7 +44,7 @@ STORES = STORES.replace('id="ios" ', '').replace('id="and" href="https://play.go
 def page(t):
     e = html.escape
     qs = [D['q'][str(i)][t['idx']] for i in ids]
-    def lis(a, b): return '\n'.join('    <li>%s</li>' % e(q) for q in qs[a:b])
+    def lis(a, b): return '\n'.join('    <li><a href="https://yeonlink.com/%sq%02d/">%s</a></li>' % (t['path'], a + k + 1, e(q)) for k, q in enumerate(qs[a:b]))
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": re.sub('<br>', ' ', t['h1']), "numberOfItems": len(qs),
           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": q} for i, q in enumerate(qs)]}
     url = 'https://yeonlink.com/' + t['path']

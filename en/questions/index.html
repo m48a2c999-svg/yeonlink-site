@@ -51,6 +51,7 @@ a{color:inherit}
 .bar nav a.pill{background:var(--ink);color:#fff}
 .bar nav a.pill:hover{background:var(--violet-deep)}
 main{padding:28px 0 56px}
+main.wrap{padding-top:28px;padding-bottom:56px}/* .wrap 의 padding 줄임꼴이 위아래 여백을 지우던 것 */
 .eyebrow{margin:0 0 14px;font-size:14px;font-weight:700;color:var(--violet);letter-spacing:.01em;display:flex;align-items:center;gap:8px}
 .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot)}
 h1{margin:0;font-family:var(--f-display);font-weight:600;font-size:clamp(30px,7.6vw,46px);line-height:1.22;letter-spacing:-.02em;text-wrap:balance}
@@ -100,6 +101,8 @@ footer a:hover{text-decoration:underline}
 
 .ql{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:8px;counter-reset:q}
 .ql li{counter-increment:q;display:flex;gap:14px;align-items:baseline;background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.88);border-radius:18px;padding:13px 16px;font-size:16px;font-weight:500}
+.ql li a{text-decoration:none;flex:1}
+.ql li a:hover{text-decoration:underline;text-decoration-color:var(--dot);text-underline-offset:3px}
 .ql li::before{content:counter(q);flex:none;min-width:1.9em;font-size:13px;font-weight:700;color:var(--violet);font-variant-numeric:tabular-nums}
 .mid{margin:22px 0;background:var(--violet-deep);color:#fff;border-radius:24px;padding:22px 20px;text-align:center}
 .mid p{margin:0 0 14px;font-family:var(--f-display);font-weight:600;font-size:20px;line-height:1.35;text-wrap:balance}
@@ -135,102 +138,102 @@ footer a:hover{text-decoration:underline}
   <section class="sec">
     <h2>The 90 questions</h2>
     <ol class="ql">
-    <li>What do you usually do in the first hour of a weekend morning?</li>
-    <li>What&#x27;s the first place you look for in a neighborhood you&#x27;ve never been to?</li>
-    <li>What plan are you most excited about right now?</li>
-    <li>When did you last laugh out loud on your own?</li>
-    <li>What surprising thing do your friends say about you?</li>
-    <li>A day off lands in your lap — where do you go?</li>
-    <li>What&#x27;s something someone did recently that you were grateful for?</li>
-    <li>What makes a place become your regular?</li>
-    <li>What song or sound are you hearing a lot of lately?</li>
-    <li>What do you always want to do on a rainy day?</li>
-    <li>How close is who you are now to what you wanted to be as a kid?</li>
-    <li>Where do you rest best?</li>
-    <li>Have you started learning anything new lately?</li>
-    <li>What ordinary thing would you most like to do with someone you love?</li>
-    <li>What&#x27;s your idea of a perfect dinner?</li>
-    <li>What&#x27;s your favorite part of the day right now?</li>
-    <li>Have you changed your mind about anything recently?</li>
-    <li>Is there a spot near you that feels like only you know about it?</li>
-    <li>What&#x27;s the best gift you&#x27;ve ever been given?</li>
-    <li>What do you like talking about when you meet someone for the first time?</li>
-    <li>What&#x27;s the first thing you do when you&#x27;re stressed?</li>
-    <li>What&#x27;s one thing you want to do before the year is out?</li>
-    <li>Is there something you always bring home from a trip?</li>
-    <li>If you were a season, which one would you be?</li>
-    <li>What scene from something you read or watched has stayed with you?</li>
-    <li>A Sunday with no plans — how do you spend it?</li>
-    <li>What&#x27;s the one place near you that you&#x27;d confidently recommend?</li>
-    <li>What small reward are you giving yourself these days?</li>
-    <li>What do the people you feel easy around have in common?</li>
-    <li>What would you say to yourself ten years from now?</li>
+    <li><a href="https://yeonlink.com/en/questions/q01/">What do you usually do in the first hour of a weekend morning?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q02/">What&#x27;s the first place you look for in a neighborhood you&#x27;ve never been to?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q03/">What plan are you most excited about right now?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q04/">When did you last laugh out loud on your own?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q05/">What surprising thing do your friends say about you?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q06/">A day off lands in your lap — where do you go?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q07/">What&#x27;s something someone did recently that you were grateful for?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q08/">What makes a place become your regular?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q09/">What song or sound are you hearing a lot of lately?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q10/">What do you always want to do on a rainy day?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q11/">How close is who you are now to what you wanted to be as a kid?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q12/">Where do you rest best?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q13/">Have you started learning anything new lately?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q14/">What ordinary thing would you most like to do with someone you love?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q15/">What&#x27;s your idea of a perfect dinner?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q16/">What&#x27;s your favorite part of the day right now?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q17/">Have you changed your mind about anything recently?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q18/">Is there a spot near you that feels like only you know about it?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q19/">What&#x27;s the best gift you&#x27;ve ever been given?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q20/">What do you like talking about when you meet someone for the first time?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q21/">What&#x27;s the first thing you do when you&#x27;re stressed?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q22/">What&#x27;s one thing you want to do before the year is out?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q23/">Is there something you always bring home from a trip?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q24/">If you were a season, which one would you be?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q25/">What scene from something you read or watched has stayed with you?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q26/">A Sunday with no plans — how do you spend it?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q27/">What&#x27;s the one place near you that you&#x27;d confidently recommend?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q28/">What small reward are you giving yourself these days?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q29/">What do the people you feel easy around have in common?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q30/">What would you say to yourself ten years from now?</a></li>
     </ol>
     <div class="mid"><p>Answer today’s question now</p><a class="cta" href="https://yeonlink.com/today/?lang=en">Answer today’s question →</a></div>
     <ol class="ql" style="counter-reset:q 30;margin-top:0">
-    <li>What does a perfect Sunday look like?</li>
-    <li>What do you do when you can&#x27;t sleep?</li>
-    <li>Morning walk or late-night walk?</li>
-    <li>What&#x27;s a tiny luxury you never skip?</li>
-    <li>Where would you take someone on a first walk?</li>
-    <li>What&#x27;s a compliment you still remember?</li>
-    <li>What&#x27;s the most underrated spot in your city?</li>
-    <li>Which café order says the most about you?</li>
-    <li>What&#x27;s a habit you picked up from someone you loved?</li>
-    <li>What makes you trust someone quickly?</li>
-    <li>What&#x27;s a small thing that instantly makes your day better?</li>
-    <li>What&#x27;s the last place you saved on your phone to try later?</li>
-    <li>What&#x27;s a skill you secretly want to show off?</li>
-    <li>What would your perfect neighborhood have on every corner?</li>
-    <li>What&#x27;s a food you&#x27;ll always cross town for?</li>
-    <li>What are you proud of this year that nobody noticed?</li>
-    <li>Which smell takes you straight back to childhood?</li>
-    <li>What would you cook for someone you like?</li>
-    <li>What&#x27;s a question you wish people asked you more?</li>
-    <li>Beach town or mountain town?</li>
-    <li>What&#x27;s the best thing you learned from a stranger?</li>
-    <li>What does a good Sunday night look like?</li>
-    <li>What&#x27;s a movie you could rewatch forever?</li>
-    <li>What&#x27;s the best street food you&#x27;ve ever had?</li>
-    <li>What were you doing the last time you lost track of time?</li>
-    <li>Which local shop do you visit most these days?</li>
-    <li>What small thing do you love doing on your own?</li>
-    <li>What&#x27;s the best thing you&#x27;ve bought recently?</li>
-    <li>What kind of person makes you laugh?</li>
-    <li>What do you think about most on your way home?</li>
+    <li><a href="https://yeonlink.com/en/questions/q31/">What does a perfect Sunday look like?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q32/">What do you do when you can&#x27;t sleep?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q33/">Morning walk or late-night walk?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q34/">What&#x27;s a tiny luxury you never skip?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q35/">Where would you take someone on a first walk?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q36/">What&#x27;s a compliment you still remember?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q37/">What&#x27;s the most underrated spot in your city?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q38/">Which café order says the most about you?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q39/">What&#x27;s a habit you picked up from someone you loved?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q40/">What makes you trust someone quickly?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q41/">What&#x27;s a small thing that instantly makes your day better?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q42/">What&#x27;s the last place you saved on your phone to try later?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q43/">What&#x27;s a skill you secretly want to show off?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q44/">What would your perfect neighborhood have on every corner?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q45/">What&#x27;s a food you&#x27;ll always cross town for?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q46/">What are you proud of this year that nobody noticed?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q47/">Which smell takes you straight back to childhood?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q48/">What would you cook for someone you like?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q49/">What&#x27;s a question you wish people asked you more?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q50/">Beach town or mountain town?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q51/">What&#x27;s the best thing you learned from a stranger?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q52/">What does a good Sunday night look like?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q53/">What&#x27;s a movie you could rewatch forever?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q54/">What&#x27;s the best street food you&#x27;ve ever had?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q55/">What were you doing the last time you lost track of time?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q56/">Which local shop do you visit most these days?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q57/">What small thing do you love doing on your own?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q58/">What&#x27;s the best thing you&#x27;ve bought recently?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q59/">What kind of person makes you laugh?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q60/">What do you think about most on your way home?</a></li>
     </ol>
     <div class="mid"><p>Answer today’s question now</p><a class="cta" href="https://yeonlink.com/today/?lang=en">Answer today’s question →</a></div>
     <ol class="ql" style="counter-reset:q 60;margin-top:0">
-    <li>If you could live in another city for a month, where would it be?</li>
-    <li>What food are you hooked on lately?</li>
-    <li>What&#x27;s the scene in your favorite photo on your phone?</li>
-    <li>Where would you like to go when meeting someone for the first time?</li>
-    <li>What makes a conversation good for you?</li>
-    <li>What snack did you love as a kid?</li>
-    <li>Do you have a little routine that&#x27;s just yours?</li>
-    <li>What phrase do you catch yourself saying a lot lately?</li>
-    <li>If you had one completely worry-free day, what would you do?</li>
-    <li>What small kindness surprised you recently?</li>
-    <li>Do you have a favorite walking route?</li>
-    <li>What do you usually eat when you eat alone?</li>
-    <li>Which one emoji describes you best?</li>
-    <li>What kind of friend are you when someone is having a hard time?</li>
-    <li>What childhood game would you love to play again?</li>
-    <li>Is there a podcast or channel you keep up with lately?</li>
-    <li>Coffee or tea?</li>
-    <li>What do you always do when you travel?</li>
-    <li>What recently made you think &quot;this is so my taste&quot;?</li>
-    <li>Where are you usually at 4 p.m. on a Sunday?</li>
-    <li>What part of you is most different from people&#x27;s first impression?</li>
-    <li>What&#x27;s your most memorable birthday?</li>
-    <li>What habit are you trying to build lately?</li>
-    <li>What song do you always sing at karaoke?</li>
-    <li>What does your favorite season smell like?</li>
-    <li>What would you love to hear from someone you like?</li>
-    <li>Do you prefer watching movies alone or with someone?</li>
-    <li>What small but useful tip did you learn recently?</li>
-    <li>What one sentence picks you back up?</li>
-    <li>What did you try for the first time recently?</li>
+    <li><a href="https://yeonlink.com/en/questions/q61/">If you could live in another city for a month, where would it be?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q62/">What food are you hooked on lately?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q63/">What&#x27;s the scene in your favorite photo on your phone?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q64/">Where would you like to go when meeting someone for the first time?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q65/">What makes a conversation good for you?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q66/">What snack did you love as a kid?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q67/">Do you have a little routine that&#x27;s just yours?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q68/">What phrase do you catch yourself saying a lot lately?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q69/">If you had one completely worry-free day, what would you do?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q70/">What small kindness surprised you recently?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q71/">Do you have a favorite walking route?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q72/">What do you usually eat when you eat alone?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q73/">Which one emoji describes you best?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q74/">What kind of friend are you when someone is having a hard time?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q75/">What childhood game would you love to play again?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q76/">Is there a podcast or channel you keep up with lately?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q77/">Coffee or tea?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q78/">What do you always do when you travel?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q79/">What recently made you think &quot;this is so my taste&quot;?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q80/">Where are you usually at 4 p.m. on a Sunday?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q81/">What part of you is most different from people&#x27;s first impression?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q82/">What&#x27;s your most memorable birthday?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q83/">What habit are you trying to build lately?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q84/">What song do you always sing at karaoke?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q85/">What does your favorite season smell like?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q86/">What would you love to hear from someone you like?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q87/">Do you prefer watching movies alone or with someone?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q88/">What small but useful tip did you learn recently?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q89/">What one sentence picks you back up?</a></li>
+    <li><a href="https://yeonlink.com/en/questions/q90/">What did you try for the first time recently?</a></li>
     </ol>
   </section>
   <div class="next">
@@ -256,6 +259,5 @@ footer a:hover{text-decoration:underline}
   </nav>
   <div>© 2026 ELMO COMPANY. Yeonlink is for adults only (19+ in Korea, 18+ elsewhere).</div>
 </footer>
-<script src="https://m48a2c999-svg.github.io/data/elmo-switcher.js" defer></script>
 </body>
 </html>

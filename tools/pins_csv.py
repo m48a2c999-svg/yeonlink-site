@@ -19,7 +19,9 @@ for n in range(1,91):
         p=by[(lang,n)]
         assert len(p['title'])<=100, (lang,n,len(p['title']))
         assert len(p['description'])<=500, (lang,n,len(p['description']))
-        rows.append((n,[p['title'],'https://yeonlink.com/'+p['file'],BOARD[lang],'',p['description'],p['link'],f"{day.isoformat()}T{TIME[lang]}",KW[lang]]))
+        # 1·2차(1~60번)는 12/29에 이미 올렸으므로 그대로 둔다. 3차(61~90번)부터는 질문별 페이지로 보낸다.
+        link=p['link'] if n<=60 else 'https://yeonlink.com/%squestions/q%02d/'%('en/' if lang=='en' else '',n)
+        rows.append((n,[p['title'],'https://yeonlink.com/'+p['file'],BOARD[lang],'',p['description'],link,f"{day.isoformat()}T{TIME[lang]}",KW[lang]]))
 HEAD=['Title','Media URL','Pinterest board','Thumbnail','Description','Link','Publish date','Keywords']
 os.makedirs(os.path.join(ROOT,'pins/bulk'),exist_ok=True)
 def emit(name,sel):

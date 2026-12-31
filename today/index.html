@@ -47,6 +47,7 @@ a{color:inherit}
 .bar nav a.pill{background:var(--ink);color:#fff}
 .bar nav a.pill:hover{background:var(--violet-deep)}
 main{padding:28px 0 56px}
+main.wrap{padding-top:28px;padding-bottom:56px}/* .wrap 의 padding 줄임꼴이 위아래 여백을 지우던 것 */
 .eyebrow{margin:0 0 14px;font-size:14px;font-weight:700;color:var(--violet);letter-spacing:.01em;display:flex;align-items:center;gap:8px}
 .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot)}
 h1{margin:0;font-family:var(--f-display);font-weight:600;font-size:clamp(30px,7.6vw,46px);line-height:1.22;letter-spacing:-.02em;text-wrap:balance}
@@ -193,7 +194,9 @@ footer a:hover{text-decoration:underline}
     document.querySelectorAll('[data-t]').forEach(function(el){var k=el.getAttribute('data-t');if(t[k]!=null)el.textContent=t[k]});
     $('ans').placeholder=t.ph;
   }
-  var ll=$('langlink');ll.textContent=t.other;ll.href=LANG==='en'?'?lang=ko':'?lang=en';ll.hreflang=LANG==='en'?'ko':'en';
+  /* ?q=번호: 질문 모음의 특정 질문(순환 질문 90개 중 하나)에 답한다. 없거나 틀리면 오늘의 질문 */
+  var pq=parseInt(qs.get('q'),10), PICK=(pq>0&&D.active.indexOf(pq)>=0&&D.q[String(pq)])?pq:0, PNO=PICK?D.active.indexOf(PICK)+1:0;
+  var ll=$('langlink');ll.textContent=t.other;ll.href=(LANG==='en'?'?lang=ko':'?lang=en')+(PICK?'&q='+PICK:'');ll.hreflang=LANG==='en'?'ko':'en';
   if(LANG==='en'){var pv=document.querySelector('footer a[data-t="priv"]');if(pv)pv.href='https://yeonlink.com/en.html';var aq=$('allq');if(aq)aq.href='https://yeonlink.com/en/questions/'}
 
   /* ---------- 날짜와 질문: 서버(0023 _question_for)와 같은 규칙 ---------- */
@@ -206,7 +209,14 @@ footer a:hover{text-decoration:underline}
     if(LANG==='en')return d.toLocaleDateString('en-US',short?{month:'short',day:'numeric'}:{weekday:'long',month:'long',day:'numeric'});
     return short?(d.getMonth()+1)+'.'+d.getDate():(d.getMonth()+1)+'월 '+d.getDate()+'일 '+t.wd[d.getDay()]}
   var now=new Date(), TODAY=new Date(now.getFullYear(),now.getMonth(),now.getDate()), Q=qText(TODAY), KEY='yl.today.'+ymd(TODAY);
-  $('day').textContent=dayLabel(TODAY)+' · '+t.label;
+  var SHAREURL='https://yeonlink.com/today/';
+  if(PICK){var pp=D.q[String(PICK)];Q=LANG==='en'?(pp[1]||pp[0]):pp[0];KEY='yl.q.'+PICK;
+    t.label=LANG==='en'?'Conversation starter':'대화가 이어지는 질문';
+    SHAREURL='https://yeonlink.com/'+(LANG==='en'?'en/':'')+'questions/q'+('0'+PNO).slice(-2)+'/';
+    $('day').textContent=LANG==='en'?('Question '+PNO+' of '+D.active.length):('질문 '+PNO+' / '+D.active.length);
+    var ld=document.querySelector('.lead');if(ld)ld.textContent=LANG==='en'?'Write your answer and we\u2019ll turn it into a card. A new question also opens for everyone each day.':'답을 적으면 카드로 만들어 드려요. 매일 새로운 질문도 하나씩 열려요.';
+    document.title=Q+' · '+(LANG==='en'?'Yeonlink':'연링크 Yeonlink');
+  }else{$('day').textContent=dayLabel(TODAY)+' · '+t.label}
   $('q').textContent=Q;
   var past=$('past'),from=D.from.split('-'),first=new Date(+from[0],from[1]-1,+from[2]);
   for(var i=1;i<=6;i++){var d=new Date(TODAY.getFullYear(),TODAY.getMonth(),TODAY.getDate()-i);if(d<first)break;
@@ -289,10 +299,10 @@ footer a:hover{text-decoration:underline}
     });
   });
   $('share').addEventListener('click',function(){
-    var text=t.label+' · “'+Q+'”\n'+t.shareText+'\nhttps://yeonlink.com/today/';
+    var text=t.label+' · “'+Q+'”\n'+t.shareText+'\n'+SHAREURL;
     try{
       if(blobFile&&navigator.canShare&&navigator.canShare({files:[blobFile]})){navigator.share({files:[blobFile],text:text}).catch(function(){});return}
-      if(navigator.share){navigator.share({text:text,url:'https://yeonlink.com/today/'}).catch(function(){});return}
+      if(navigator.share){navigator.share({text:text,url:SHAREURL}).catch(function(){});return}
     }catch(_){}
     $('save').click();
   });
